@@ -1,6 +1,6 @@
 {
   "generatedDateTaipei": "2026-12-01",
-  "latestRevenueMonth": "2026-10",
+  "latestRevenueMonth": "2026-11",
   "targetReportingMonth": "2026-11",
   "exchangeRateHistory": {
     "baseCurrency": "USD",
@@ -9,15 +9,15 @@
     "sourceName": "Central Bank of the Republic of China (Taiwan)",
     "sourceUrl": "https://cpx.cbc.gov.tw/API/DataAPI/Get?FileName=BP01D01",
     "coverageStartMonth": "2021-07",
-    "coverageEndMonth": "2026-10",
-    "monthlyRateCount": 64,
-    "latestAverageTwdPerUsd": 32.182368,
-    "latestObservationDate": "2026-10-30",
-    "sourceLastUpdatedDate": "2026-11-02"
+    "coverageEndMonth": "2026-11",
+    "monthlyRateCount": 65,
+    "latestAverageTwdPerUsd": 32.880952,
+    "latestObservationDate": "2026-11-30",
+    "sourceLastUpdatedDate": "2026-12-01"
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19766,
+  "revenueObservationCount": 19769,
   "companies": [
     {
       "id": 1,
@@ -651,13 +651,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1134087000,
-      "latestMomPercent": -0.2349664572406792,
-      "latestYoyPercent": 20.510376486340018,
-      "latestYtdRevenueNt": 10632077000,
-      "latestYtdYoyPercent": 17.284346514048096,
-      "latestPublicationTimestamp": "2026-11-02T09:18:58.328Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1161567000,
+      "latestMomPercent": 2.4230945244941524,
+      "latestYoyPercent": 33.279213887317574,
+      "latestYtdRevenueNt": 11793644000,
+      "latestYtdYoyPercent": 18.68723169022603,
+      "latestPublicationTimestamp": "2026-12-01T15:52:12.802Z",
       "restatementFlag": false
     },
     {
@@ -1598,14 +1598,14 @@
       "classifications": [
         "Test & Inspection Equipment"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 926468000,
-      "latestMomPercent": 6.733977253875505,
-      "latestYoyPercent": 71.92792324679422,
-      "latestYtdRevenueNt": 9213217000,
-      "latestYtdYoyPercent": 33.04466992687986,
-      "latestPublicationTimestamp": "2026-11-02T19:43:40.689Z",
-      "restatementFlag": true
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1071163000,
+      "latestMomPercent": 15.617916646878252,
+      "latestYoyPercent": 31.778193597120268,
+      "latestYtdRevenueNt": 10284380000,
+      "latestYtdYoyPercent": 32.91160916229104,
+      "latestPublicationTimestamp": "2026-12-01T15:52:12.802Z",
+      "restatementFlag": false
     },
     {
       "id": 100,
@@ -4002,13 +4002,13 @@
       "classifications": [
         "Fab Equipment & Automation"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 673472000,
-      "latestMomPercent": -3.1493934181991796,
-      "latestYoyPercent": 28.07570378005435,
-      "latestYtdRevenueNt": 6186692000,
-      "latestYtdYoyPercent": 15.030109751662414,
-      "latestPublicationTimestamp": "2026-11-02T09:18:58.328Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 654445000,
+      "latestMomPercent": -2.825210253729925,
+      "latestYoyPercent": 14.723133773682807,
+      "latestYtdRevenueNt": 6841137000,
+      "latestYtdYoyPercent": 15.00065307497452,
+      "latestPublicationTimestamp": "2026-12-01T15:52:12.802Z",
       "restatementFlag": false
     },
     {
