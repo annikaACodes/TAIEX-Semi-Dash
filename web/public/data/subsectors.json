@@ -3615,6 +3615,13 @@
         "simpleYoyPercent": 15.53,
         "revenueWeightedYoyPercent": 32.56,
         "reportingCompanies": 24
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 3451625000,
+        "simpleYoyPercent": 35.34,
+        "revenueWeightedYoyPercent": 35.34,
+        "reportingCompanies": 1
       }
     ],
     "OSAT": [
@@ -4515,6 +4522,13 @@
         "simpleYoyPercent": 237.8,
         "revenueWeightedYoyPercent": 337.34,
         "reportingCompanies": 10
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 7171290000,
+        "simpleYoyPercent": 411.84,
+        "revenueWeightedYoyPercent": 411.84,
+        "reportingCompanies": 1
       }
     ],
     "Wafer & Process Materials": [
@@ -6775,10 +6789,10 @@
       },
       {
         "month": "2026-11",
-        "aggregateRevenueNt": 1071163000,
-        "simpleYoyPercent": 31.78,
-        "revenueWeightedYoyPercent": 31.78,
-        "reportingCompanies": 1
+        "aggregateRevenueNt": 1346846000,
+        "simpleYoyPercent": 32.43,
+        "revenueWeightedYoyPercent": 32.05,
+        "reportingCompanies": 2
       }
     ],
     "Connectivity & Interface IC Design": [
@@ -8579,6 +8593,13 @@
         "simpleYoyPercent": 57.66,
         "revenueWeightedYoyPercent": 53.18,
         "reportingCompanies": 14
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 7171290000,
+        "simpleYoyPercent": 411.84,
+        "revenueWeightedYoyPercent": 411.84,
+        "reportingCompanies": 1
       }
     ],
     "LED & Optoelectronics": [
@@ -9029,6 +9050,13 @@
         "simpleYoyPercent": 27.11,
         "revenueWeightedYoyPercent": 31.36,
         "reportingCompanies": 17
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 293627000,
+        "simpleYoyPercent": 8.69,
+        "revenueWeightedYoyPercent": 20.04,
+        "reportingCompanies": 2
       }
     ],
     "Solar & PV": [
@@ -9929,6 +9957,13 @@
         "simpleYoyPercent": 3.78,
         "revenueWeightedYoyPercent": 35.46,
         "reportingCompanies": 22
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 2083990000,
+        "simpleYoyPercent": 39.58,
+        "revenueWeightedYoyPercent": 27.94,
+        "reportingCompanies": 2
       }
     ],
     "Analog & Power IC Design": [
@@ -12179,6 +12214,13 @@
         "simpleYoyPercent": 8.61,
         "revenueWeightedYoyPercent": 17.72,
         "reportingCompanies": 3
+      },
+      {
+        "month": "2026-11",
+        "aggregateRevenueNt": 124361000,
+        "simpleYoyPercent": -34.91,
+        "revenueWeightedYoyPercent": -34.91,
+        "reportingCompanies": 1
       }
     ]
   },
@@ -13279,9 +13321,9 @@
       },
       "Interconnect": {
         "month": "mix",
-        "aggregateRevenueNt": 34858477000,
-        "simpleYoyPercent": 15.53,
-        "revenueWeightedYoyPercent": 32.56,
+        "aggregateRevenueNt": 34921606000,
+        "simpleYoyPercent": 15.67,
+        "revenueWeightedYoyPercent": 32.89,
         "reportingCompanies": 24,
         "companies": [
           {
@@ -13290,9 +13332,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 11846162000,
             "yoyPercent": 79.99209905355778,
-            "revenueWeightPercent": 33.98,
+            "revenueWeightPercent": 33.92,
             "simpleYoyContributionPercentPoints": 3.33,
-            "revenueWeightedYoyContributionPercentPoints": 27.18
+            "revenueWeightedYoyContributionPercentPoints": 27.14
           },
           {
             "ticker": "2392",
@@ -13300,19 +13342,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 7625451000,
             "yoyPercent": -24.86955416535504,
-            "revenueWeightPercent": 21.88,
+            "revenueWeightPercent": 21.84,
             "simpleYoyContributionPercentPoints": -1.04,
-            "revenueWeightedYoyContributionPercentPoints": -5.44
+            "revenueWeightedYoyContributionPercentPoints": -5.43
           },
           {
             "ticker": "3023",
             "name": "SINBON",
-            "reportingMonth": "2026-10",
-            "revenueNt": 3388496000,
-            "yoyPercent": 31.997039460870244,
-            "revenueWeightPercent": 9.72,
-            "simpleYoyContributionPercentPoints": 1.33,
-            "revenueWeightedYoyContributionPercentPoints": 3.11
+            "reportingMonth": "2026-11",
+            "revenueNt": 3451625000,
+            "yoyPercent": 35.34101839104707,
+            "revenueWeightPercent": 9.88,
+            "simpleYoyContributionPercentPoints": 1.47,
+            "revenueWeightedYoyContributionPercentPoints": 3.49
           },
           {
             "ticker": "3533",
@@ -13320,7 +13362,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 3196358000,
             "yoyPercent": 12.464972984688742,
-            "revenueWeightPercent": 9.17,
+            "revenueWeightPercent": 9.15,
             "simpleYoyContributionPercentPoints": 0.52,
             "revenueWeightedYoyContributionPercentPoints": 1.14
           },
@@ -13330,7 +13372,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1995950000,
             "yoyPercent": 27.81556699406885,
-            "revenueWeightPercent": 5.73,
+            "revenueWeightPercent": 5.72,
             "simpleYoyContributionPercentPoints": 1.16,
             "revenueWeightedYoyContributionPercentPoints": 1.59
           },
@@ -13350,7 +13392,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 730482000,
             "yoyPercent": 22.562654465467688,
-            "revenueWeightPercent": 2.1,
+            "revenueWeightPercent": 2.09,
             "simpleYoyContributionPercentPoints": 0.94,
             "revenueWeightedYoyContributionPercentPoints": 0.47
           },
@@ -13360,7 +13402,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 717610000,
             "yoyPercent": 7.65565671885853,
-            "revenueWeightPercent": 2.06,
+            "revenueWeightPercent": 2.05,
             "simpleYoyContributionPercentPoints": 0.32,
             "revenueWeightedYoyContributionPercentPoints": 0.16
           },
@@ -13370,7 +13412,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 573855000,
             "yoyPercent": 52.466111556875724,
-            "revenueWeightPercent": 1.65,
+            "revenueWeightPercent": 1.64,
             "simpleYoyContributionPercentPoints": 2.19,
             "revenueWeightedYoyContributionPercentPoints": 0.86
           },
@@ -13420,7 +13462,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 354141000,
             "yoyPercent": 33.77289571001726,
-            "revenueWeightPercent": 1.02,
+            "revenueWeightPercent": 1.01,
             "simpleYoyContributionPercentPoints": 1.41,
             "revenueWeightedYoyContributionPercentPoints": 0.34
           },
@@ -13492,7 +13534,7 @@
             "yoyPercent": 18.42221709184655,
             "revenueWeightPercent": 0.35,
             "simpleYoyContributionPercentPoints": 0.77,
-            "revenueWeightedYoyContributionPercentPoints": 0.07
+            "revenueWeightedYoyContributionPercentPoints": 0.06
           },
           {
             "ticker": "6133",
@@ -13687,9 +13729,9 @@
       },
       "Memory": {
         "month": "mix",
-        "aggregateRevenueNt": 113218443000,
-        "simpleYoyPercent": 237.8,
-        "revenueWeightedYoyPercent": 337.34,
+        "aggregateRevenueNt": 113843796000,
+        "simpleYoyPercent": 235.97,
+        "revenueWeightedYoyPercent": 336.7,
         "reportingCompanies": 10,
         "companies": [
           {
@@ -13698,9 +13740,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 46476051000,
             "yoyPercent": 487.72943534104417,
-            "revenueWeightPercent": 41.05,
+            "revenueWeightPercent": 40.82,
             "simpleYoyContributionPercentPoints": 48.77,
-            "revenueWeightedYoyContributionPercentPoints": 200.21
+            "revenueWeightedYoyContributionPercentPoints": 199.11
           },
           {
             "ticker": "2344",
@@ -13708,9 +13750,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 29360613000,
             "yoyPercent": 256.9590857564141,
-            "revenueWeightPercent": 25.93,
+            "revenueWeightPercent": 25.79,
             "simpleYoyContributionPercentPoints": 25.7,
-            "revenueWeightedYoyContributionPercentPoints": 66.64
+            "revenueWeightedYoyContributionPercentPoints": 66.27
           },
           {
             "ticker": "2337",
@@ -13718,9 +13760,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 8413362000,
             "yoyPercent": 217.1919858274479,
-            "revenueWeightPercent": 7.43,
+            "revenueWeightPercent": 7.39,
             "simpleYoyContributionPercentPoints": 21.72,
-            "revenueWeightedYoyContributionPercentPoints": 16.14
+            "revenueWeightedYoyContributionPercentPoints": 16.05
           },
           {
             "ticker": "6770",
@@ -13728,19 +13770,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 8027766000,
             "yoyPercent": 94.18661664949624,
-            "revenueWeightPercent": 7.09,
+            "revenueWeightPercent": 7.05,
             "simpleYoyContributionPercentPoints": 9.42,
-            "revenueWeightedYoyContributionPercentPoints": 6.68
+            "revenueWeightedYoyContributionPercentPoints": 6.64
           },
           {
             "ticker": "3006",
             "name": "ESMT",
-            "reportingMonth": "2026-10",
-            "revenueNt": 6545937000,
-            "yoyPercent": 430.0611365734368,
-            "revenueWeightPercent": 5.78,
-            "simpleYoyContributionPercentPoints": 43.01,
-            "revenueWeightedYoyContributionPercentPoints": 24.86
+            "reportingMonth": "2026-11",
+            "revenueNt": 7171290000,
+            "yoyPercent": 411.8408825204593,
+            "revenueWeightPercent": 6.3,
+            "simpleYoyContributionPercentPoints": 41.18,
+            "revenueWeightedYoyContributionPercentPoints": 25.94
           },
           {
             "ticker": "2451",
@@ -13748,9 +13790,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 5025142000,
             "yoyPercent": 191.62415264540607,
-            "revenueWeightPercent": 4.44,
+            "revenueWeightPercent": 4.41,
             "simpleYoyContributionPercentPoints": 19.16,
-            "revenueWeightedYoyContributionPercentPoints": 8.51
+            "revenueWeightedYoyContributionPercentPoints": 8.46
           },
           {
             "ticker": "8271",
@@ -13758,9 +13800,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 3076324000,
             "yoyPercent": 147.65345692161176,
-            "revenueWeightPercent": 2.72,
+            "revenueWeightPercent": 2.7,
             "simpleYoyContributionPercentPoints": 14.77,
-            "revenueWeightedYoyContributionPercentPoints": 4.01
+            "revenueWeightedYoyContributionPercentPoints": 3.99
           },
           {
             "ticker": "4967",
@@ -13768,9 +13810,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 2858570000,
             "yoyPercent": 159.3995435550978,
-            "revenueWeightPercent": 2.52,
+            "revenueWeightPercent": 2.51,
             "simpleYoyContributionPercentPoints": 15.94,
-            "revenueWeightedYoyContributionPercentPoints": 4.02
+            "revenueWeightedYoyContributionPercentPoints": 4
           },
           {
             "ticker": "3135",
@@ -13778,9 +13820,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 2135828000,
             "yoyPercent": 237.29689096505317,
-            "revenueWeightPercent": 1.89,
+            "revenueWeightPercent": 1.88,
             "simpleYoyContributionPercentPoints": 23.73,
-            "revenueWeightedYoyContributionPercentPoints": 4.48
+            "revenueWeightedYoyContributionPercentPoints": 4.45
           },
           {
             "ticker": "6531",
@@ -13788,9 +13830,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1298850000,
             "yoyPercent": 155.8579322164111,
-            "revenueWeightPercent": 1.15,
+            "revenueWeightPercent": 1.14,
             "simpleYoyContributionPercentPoints": 15.59,
-            "revenueWeightedYoyContributionPercentPoints": 1.79
+            "revenueWeightedYoyContributionPercentPoints": 1.78
           }
         ]
       },
@@ -14352,9 +14394,9 @@
       },
       "Test & Inspection Equipment": {
         "month": "mix",
-        "aggregateRevenueNt": 15177570000,
-        "simpleYoyPercent": 78.71,
-        "revenueWeightedYoyPercent": 107.18,
+        "aggregateRevenueNt": 15198452000,
+        "simpleYoyPercent": 77.42,
+        "revenueWeightedYoyPercent": 106.82,
         "reportingCompanies": 12,
         "companies": [
           {
@@ -14363,9 +14405,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 6254326000,
             "yoyPercent": 163.2560218675471,
-            "revenueWeightPercent": 41.21,
+            "revenueWeightPercent": 41.15,
             "simpleYoyContributionPercentPoints": 13.6,
-            "revenueWeightedYoyContributionPercentPoints": 67.27
+            "revenueWeightedYoyContributionPercentPoints": 67.18
           },
           {
             "ticker": "7769",
@@ -14373,9 +14415,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 5222840000,
             "yoyPercent": 78.80125202368616,
-            "revenueWeightPercent": 34.41,
+            "revenueWeightPercent": 34.36,
             "simpleYoyContributionPercentPoints": 6.57,
-            "revenueWeightedYoyContributionPercentPoints": 27.12
+            "revenueWeightedYoyContributionPercentPoints": 27.08
           },
           {
             "ticker": "6515",
@@ -14383,9 +14425,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1106516000,
             "yoyPercent": 62.62345388703381,
-            "revenueWeightPercent": 7.29,
+            "revenueWeightPercent": 7.28,
             "simpleYoyContributionPercentPoints": 5.22,
-            "revenueWeightedYoyContributionPercentPoints": 4.57
+            "revenueWeightedYoyContributionPercentPoints": 4.56
           },
           {
             "ticker": "3030",
@@ -14393,7 +14435,7 @@
             "reportingMonth": "2026-11",
             "revenueNt": 1071163000,
             "yoyPercent": 31.778193597120268,
-            "revenueWeightPercent": 7.06,
+            "revenueWeightPercent": 7.05,
             "simpleYoyContributionPercentPoints": 2.65,
             "revenueWeightedYoyContributionPercentPoints": 2.24
           },
@@ -14403,7 +14445,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 403332000,
             "yoyPercent": 95.58715133646274,
-            "revenueWeightPercent": 2.66,
+            "revenueWeightPercent": 2.65,
             "simpleYoyContributionPercentPoints": 7.97,
             "revenueWeightedYoyContributionPercentPoints": 2.54
           },
@@ -14430,12 +14472,12 @@
           {
             "ticker": "6830",
             "name": "MSS",
-            "reportingMonth": "2026-10",
-            "revenueNt": 254801000,
-            "yoyPercent": 48.514857256099695,
-            "revenueWeightPercent": 1.68,
-            "simpleYoyContributionPercentPoints": 4.04,
-            "revenueWeightedYoyContributionPercentPoints": 0.81
+            "reportingMonth": "2026-11",
+            "revenueNt": 275683000,
+            "yoyPercent": 33.0876105511142,
+            "revenueWeightPercent": 1.81,
+            "simpleYoyContributionPercentPoints": 2.76,
+            "revenueWeightedYoyContributionPercentPoints": 0.6
           },
           {
             "ticker": "6706",
@@ -14808,9 +14850,9 @@
       },
       "Logic IC Design": {
         "month": "mix",
-        "aggregateRevenueNt": 70787807000,
-        "simpleYoyPercent": 57.66,
-        "revenueWeightedYoyPercent": 53.18,
+        "aggregateRevenueNt": 71413160000,
+        "simpleYoyPercent": 56.36,
+        "revenueWeightedYoyPercent": 54.65,
         "reportingCompanies": 14,
         "companies": [
           {
@@ -14819,19 +14861,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 55025656000,
             "yoyPercent": 5.765176122338701,
-            "revenueWeightPercent": 77.73,
+            "revenueWeightPercent": 77.05,
             "simpleYoyContributionPercentPoints": 0.41,
-            "revenueWeightedYoyContributionPercentPoints": 4.48
+            "revenueWeightedYoyContributionPercentPoints": 4.44
           },
           {
             "ticker": "3006",
             "name": "ESMT",
-            "reportingMonth": "2026-10",
-            "revenueNt": 6545937000,
-            "yoyPercent": 430.0611365734368,
-            "revenueWeightPercent": 9.25,
-            "simpleYoyContributionPercentPoints": 30.72,
-            "revenueWeightedYoyContributionPercentPoints": 39.77
+            "reportingMonth": "2026-11",
+            "revenueNt": 7171290000,
+            "yoyPercent": 411.8408825204593,
+            "revenueWeightPercent": 10.04,
+            "simpleYoyContributionPercentPoints": 29.42,
+            "revenueWeightedYoyContributionPercentPoints": 41.36
           },
           {
             "ticker": "4919",
@@ -14839,7 +14881,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 2695604000,
             "yoyPercent": 17.716899922442163,
-            "revenueWeightPercent": 3.81,
+            "revenueWeightPercent": 3.77,
             "simpleYoyContributionPercentPoints": 1.27,
             "revenueWeightedYoyContributionPercentPoints": 0.67
           },
@@ -14849,9 +14891,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 2029553000,
             "yoyPercent": 177.78351108093904,
-            "revenueWeightPercent": 2.87,
+            "revenueWeightPercent": 2.84,
             "simpleYoyContributionPercentPoints": 12.7,
-            "revenueWeightedYoyContributionPercentPoints": 5.1
+            "revenueWeightedYoyContributionPercentPoints": 5.05
           },
           {
             "ticker": "6531",
@@ -14859,9 +14901,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1298850000,
             "yoyPercent": 155.8579322164111,
-            "revenueWeightPercent": 1.83,
+            "revenueWeightPercent": 1.82,
             "simpleYoyContributionPercentPoints": 11.13,
-            "revenueWeightedYoyContributionPercentPoints": 2.86
+            "revenueWeightedYoyContributionPercentPoints": 2.83
           },
           {
             "ticker": "2388",
@@ -14869,7 +14911,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 977956000,
             "yoyPercent": -22.588172713715334,
-            "revenueWeightPercent": 1.38,
+            "revenueWeightPercent": 1.37,
             "simpleYoyContributionPercentPoints": -1.61,
             "revenueWeightedYoyContributionPercentPoints": -0.31
           },
@@ -14889,7 +14931,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 546177000,
             "yoyPercent": 7.043785534957284,
-            "revenueWeightPercent": 0.77,
+            "revenueWeightPercent": 0.76,
             "simpleYoyContributionPercentPoints": 0.5,
             "revenueWeightedYoyContributionPercentPoints": 0.05
           },
@@ -14899,7 +14941,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 360020000,
             "yoyPercent": 52.56700921707808,
-            "revenueWeightPercent": 0.51,
+            "revenueWeightPercent": 0.5,
             "simpleYoyContributionPercentPoints": 3.75,
             "revenueWeightedYoyContributionPercentPoints": 0.27
           },
@@ -14919,7 +14961,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 203259000,
             "yoyPercent": 30.833499617011142,
-            "revenueWeightPercent": 0.29,
+            "revenueWeightPercent": 0.28,
             "simpleYoyContributionPercentPoints": 2.2,
             "revenueWeightedYoyContributionPercentPoints": 0.09
           },
@@ -14929,7 +14971,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 131510000,
             "yoyPercent": -26.418504199141708,
-            "revenueWeightPercent": 0.19,
+            "revenueWeightPercent": 0.18,
             "simpleYoyContributionPercentPoints": -1.89,
             "revenueWeightedYoyContributionPercentPoints": -0.05
           },
@@ -14957,9 +14999,9 @@
       },
       "LED & Optoelectronics": {
         "month": "mix",
-        "aggregateRevenueNt": 6403231000,
-        "simpleYoyPercent": 27.11,
-        "revenueWeightedYoyPercent": 31.36,
+        "aggregateRevenueNt": 6377780000,
+        "simpleYoyPercent": 23.14,
+        "revenueWeightedYoyPercent": 30.51,
         "reportingCompanies": 17,
         "companies": [
           {
@@ -14968,9 +15010,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1974716000,
             "yoyPercent": 16.806874792231316,
-            "revenueWeightPercent": 30.84,
+            "revenueWeightPercent": 30.96,
             "simpleYoyContributionPercentPoints": 0.99,
-            "revenueWeightedYoyContributionPercentPoints": 5.18
+            "revenueWeightedYoyContributionPercentPoints": 5.2
           },
           {
             "ticker": "2393",
@@ -14978,9 +15020,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1853816000,
             "yoyPercent": 27.177269368845884,
-            "revenueWeightPercent": 28.95,
+            "revenueWeightPercent": 29.07,
             "simpleYoyContributionPercentPoints": 1.6,
-            "revenueWeightedYoyContributionPercentPoints": 7.87
+            "revenueWeightedYoyContributionPercentPoints": 7.9
           },
           {
             "ticker": "2486",
@@ -14988,9 +15030,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 848321000,
             "yoyPercent": 67.86469051765079,
-            "revenueWeightPercent": 13.25,
+            "revenueWeightPercent": 13.3,
             "simpleYoyContributionPercentPoints": 3.99,
-            "revenueWeightedYoyContributionPercentPoints": 8.99
+            "revenueWeightedYoyContributionPercentPoints": 9.03
           },
           {
             "ticker": "4949",
@@ -14998,19 +15040,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 373489000,
             "yoyPercent": 68.40745433475969,
-            "revenueWeightPercent": 5.83,
+            "revenueWeightPercent": 5.86,
             "simpleYoyContributionPercentPoints": 4.02,
-            "revenueWeightedYoyContributionPercentPoints": 3.99
-          },
-          {
-            "ticker": "3591",
-            "name": "EDISON OPTO",
-            "reportingMonth": "2026-10",
-            "revenueNt": 264128000,
-            "yoyPercent": 35.57818659658344,
-            "revenueWeightPercent": 4.12,
-            "simpleYoyContributionPercentPoints": 2.09,
-            "revenueWeightedYoyContributionPercentPoints": 1.47
+            "revenueWeightedYoyContributionPercentPoints": 4.01
           },
           {
             "ticker": "2426",
@@ -15018,9 +15050,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 251448000,
             "yoyPercent": 50.90380968384665,
-            "revenueWeightPercent": 3.93,
+            "revenueWeightPercent": 3.94,
             "simpleYoyContributionPercentPoints": 2.99,
-            "revenueWeightedYoyContributionPercentPoints": 2
+            "revenueWeightedYoyContributionPercentPoints": 2.01
+          },
+          {
+            "ticker": "3591",
+            "name": "EDISON OPTO",
+            "reportingMonth": "2026-11",
+            "revenueNt": 235731000,
+            "yoyPercent": 27.434561200549243,
+            "revenueWeightPercent": 3.7,
+            "simpleYoyContributionPercentPoints": 1.61,
+            "revenueWeightedYoyContributionPercentPoints": 1.01
           },
           {
             "ticker": "6168",
@@ -15028,7 +15070,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 195973000,
             "yoyPercent": 14.287963702740374,
-            "revenueWeightPercent": 3.06,
+            "revenueWeightPercent": 3.07,
             "simpleYoyContributionPercentPoints": 0.84,
             "revenueWeightedYoyContributionPercentPoints": 0.44
           },
@@ -15038,7 +15080,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 99336000,
             "yoyPercent": 15.038795599305153,
-            "revenueWeightPercent": 1.55,
+            "revenueWeightPercent": 1.56,
             "simpleYoyContributionPercentPoints": 0.88,
             "revenueWeightedYoyContributionPercentPoints": 0.23
           },
@@ -15050,7 +15092,7 @@
             "yoyPercent": -12.658535900483916,
             "revenueWeightPercent": 1.46,
             "simpleYoyContributionPercentPoints": -0.74,
-            "revenueWeightedYoyContributionPercentPoints": -0.18
+            "revenueWeightedYoyContributionPercentPoints": -0.19
           },
           {
             "ticker": "5244",
@@ -15083,6 +15125,16 @@
             "revenueWeightedYoyContributionPercentPoints": 0.33
           },
           {
+            "ticker": "6164",
+            "name": "LEDTECH",
+            "reportingMonth": "2026-11",
+            "revenueNt": 57896000,
+            "yoyPercent": -10.060274653576089,
+            "revenueWeightPercent": 0.91,
+            "simpleYoyContributionPercentPoints": -0.59,
+            "revenueWeightedYoyContributionPercentPoints": -0.09
+          },
+          {
             "ticker": "2466",
             "name": "COSMO",
             "reportingMonth": "2026-10",
@@ -15093,22 +15145,12 @@
             "revenueWeightedYoyContributionPercentPoints": 0.49
           },
           {
-            "ticker": "6164",
-            "name": "LEDTECH",
-            "reportingMonth": "2026-10",
-            "revenueNt": 54950000,
-            "yoyPercent": 49.357179745046345,
-            "revenueWeightPercent": 0.86,
-            "simpleYoyContributionPercentPoints": 2.9,
-            "revenueWeightedYoyContributionPercentPoints": 0.42
-          },
-          {
             "ticker": "2429",
             "name": "PWT",
             "reportingMonth": "2026-10",
             "revenueNt": 53285000,
             "yoyPercent": 11.195742904841403,
-            "revenueWeightPercent": 0.83,
+            "revenueWeightPercent": 0.84,
             "simpleYoyContributionPercentPoints": 0.66,
             "revenueWeightedYoyContributionPercentPoints": 0.09
           },
@@ -15195,9 +15237,9 @@
       },
       "Display & Optical Components": {
         "month": "mix",
-        "aggregateRevenueNt": 71794458000,
-        "simpleYoyPercent": 3.78,
-        "revenueWeightedYoyPercent": 35.46,
+        "aggregateRevenueNt": 71896388000,
+        "simpleYoyPercent": 4.54,
+        "revenueWeightedYoyPercent": 35.72,
         "reportingCompanies": 22,
         "companies": [
           {
@@ -15206,7 +15248,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 20778949000,
             "yoyPercent": -0.653995601493746,
-            "revenueWeightPercent": 28.94,
+            "revenueWeightPercent": 28.9,
             "simpleYoyContributionPercentPoints": -0.03,
             "revenueWeightedYoyContributionPercentPoints": -0.19
           },
@@ -15216,7 +15258,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 18464895000,
             "yoyPercent": 1.4143942033146906,
-            "revenueWeightPercent": 25.72,
+            "revenueWeightPercent": 25.68,
             "simpleYoyContributionPercentPoints": 0.06,
             "revenueWeightedYoyContributionPercentPoints": 0.36
           },
@@ -15226,9 +15268,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 13307254000,
             "yoyPercent": 167.4858259540119,
-            "revenueWeightPercent": 18.54,
+            "revenueWeightPercent": 18.51,
             "simpleYoyContributionPercentPoints": 7.61,
-            "revenueWeightedYoyContributionPercentPoints": 31.04
+            "revenueWeightedYoyContributionPercentPoints": 31
           },
           {
             "ticker": "3673",
@@ -15236,7 +15278,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 5825514000,
             "yoyPercent": 35.37355622026692,
-            "revenueWeightPercent": 8.11,
+            "revenueWeightPercent": 8.1,
             "simpleYoyContributionPercentPoints": 1.61,
             "revenueWeightedYoyContributionPercentPoints": 2.87
           },
@@ -15246,7 +15288,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 3296236000,
             "yoyPercent": -6.629933161336229,
-            "revenueWeightPercent": 4.59,
+            "revenueWeightPercent": 4.58,
             "simpleYoyContributionPercentPoints": -0.3,
             "revenueWeightedYoyContributionPercentPoints": -0.3
           },
@@ -15256,19 +15298,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 3021841000,
             "yoyPercent": 31.28569870736303,
-            "revenueWeightPercent": 4.21,
+            "revenueWeightPercent": 4.2,
             "simpleYoyContributionPercentPoints": 1.42,
-            "revenueWeightedYoyContributionPercentPoints": 1.32
+            "revenueWeightedYoyContributionPercentPoints": 1.31
           },
           {
             "ticker": "8215",
             "name": "BMC",
-            "reportingMonth": "2026-10",
-            "revenueNt": 1604350000,
-            "yoyPercent": 9.797042970279142,
-            "revenueWeightPercent": 2.23,
-            "simpleYoyContributionPercentPoints": 0.45,
-            "revenueWeightedYoyContributionPercentPoints": 0.22
+            "reportingMonth": "2026-11",
+            "revenueNt": 1657609000,
+            "yoyPercent": 19.881695576204308,
+            "revenueWeightPercent": 2.31,
+            "simpleYoyContributionPercentPoints": 0.9,
+            "revenueWeightedYoyContributionPercentPoints": 0.46
           },
           {
             "ticker": "6120",
@@ -15306,9 +15348,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 542059000,
             "yoyPercent": -23.648177545147608,
-            "revenueWeightPercent": 0.76,
+            "revenueWeightPercent": 0.75,
             "simpleYoyContributionPercentPoints": -1.07,
             "revenueWeightedYoyContributionPercentPoints": -0.18
+          },
+          {
+            "ticker": "3168",
+            "name": "DATA IMAGE",
+            "reportingMonth": "2026-11",
+            "revenueNt": 426381000,
+            "yoyPercent": 59.273301855781014,
+            "revenueWeightPercent": 0.59,
+            "simpleYoyContributionPercentPoints": 2.69,
+            "revenueWeightedYoyContributionPercentPoints": 0.35
           },
           {
             "ticker": "4935",
@@ -15319,16 +15371,6 @@
             "revenueWeightPercent": 0.55,
             "simpleYoyContributionPercentPoints": 0.86,
             "revenueWeightedYoyContributionPercentPoints": 0.1
-          },
-          {
-            "ticker": "3168",
-            "name": "DATA IMAGE",
-            "reportingMonth": "2026-10",
-            "revenueNt": 377710000,
-            "yoyPercent": 52.66314759876159,
-            "revenueWeightPercent": 0.53,
-            "simpleYoyContributionPercentPoints": 2.39,
-            "revenueWeightedYoyContributionPercentPoints": 0.28
           },
           {
             "ticker": "2461",
@@ -15356,7 +15398,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 219156000,
             "yoyPercent": -9.261191434391613,
-            "revenueWeightPercent": 0.31,
+            "revenueWeightPercent": 0.3,
             "simpleYoyContributionPercentPoints": -0.42,
             "revenueWeightedYoyContributionPercentPoints": -0.03
           },
@@ -15680,9 +15722,9 @@
       },
       "Sensor & Imaging IC Design": {
         "month": "mix",
-        "aggregateRevenueNt": 1146006000,
-        "simpleYoyPercent": 8.61,
-        "revenueWeightedYoyPercent": 17.72,
+        "aggregateRevenueNt": 1126543000,
+        "simpleYoyPercent": 1.7,
+        "revenueWeightedYoyPercent": 15.98,
         "reportingCompanies": 3,
         "companies": [
           {
@@ -15691,19 +15733,19 @@
             "reportingMonth": "2026-10",
             "revenueNt": 908258000,
             "yoyPercent": 22.828360964118072,
-            "revenueWeightPercent": 79.25,
+            "revenueWeightPercent": 80.62,
             "simpleYoyContributionPercentPoints": 7.61,
-            "revenueWeightedYoyContributionPercentPoints": 18.09
+            "revenueWeightedYoyContributionPercentPoints": 18.41
           },
           {
             "ticker": "3530",
             "name": "SOI",
-            "reportingMonth": "2026-10",
-            "revenueNt": 143824000,
-            "yoyPercent": -14.182573257832964,
-            "revenueWeightPercent": 12.55,
-            "simpleYoyContributionPercentPoints": -4.73,
-            "revenueWeightedYoyContributionPercentPoints": -1.78
+            "reportingMonth": "2026-11",
+            "revenueNt": 124361000,
+            "yoyPercent": -34.91304188539219,
+            "revenueWeightPercent": 11.04,
+            "simpleYoyContributionPercentPoints": -11.64,
+            "revenueWeightedYoyContributionPercentPoints": -3.85
           },
           {
             "ticker": "6695",
@@ -15711,9 +15753,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 93924000,
             "yoyPercent": 17.191126194694682,
-            "revenueWeightPercent": 8.2,
+            "revenueWeightPercent": 8.34,
             "simpleYoyContributionPercentPoints": 5.73,
-            "revenueWeightedYoyContributionPercentPoints": 1.41
+            "revenueWeightedYoyContributionPercentPoints": 1.43
           }
         ]
       }
@@ -16814,11 +16856,21 @@
       },
       "Interconnect": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 3451625000,
+        "simpleYoyPercent": 35.34,
+        "revenueWeightedYoyPercent": 35.34,
+        "reportingCompanies": 1,
         "companies": [
+          {
+            "ticker": "3023",
+            "name": "SINBON",
+            "reportingMonth": "2026-11",
+            "revenueNt": 3451625000,
+            "yoyPercent": 35.34101839104707,
+            "revenueWeightPercent": 100,
+            "simpleYoyContributionPercentPoints": 35.34,
+            "revenueWeightedYoyContributionPercentPoints": 35.34
+          },
           {
             "ticker": "2328",
             "name": "PI",
@@ -16892,16 +16944,6 @@
           {
             "ticker": "3021",
             "name": "WELLTEND",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "3023",
-            "name": "SINBON",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -17222,11 +17264,21 @@
       },
       "Memory": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 7171290000,
+        "simpleYoyPercent": 411.84,
+        "revenueWeightedYoyPercent": 411.84,
+        "reportingCompanies": 1,
         "companies": [
+          {
+            "ticker": "3006",
+            "name": "ESMT",
+            "reportingMonth": "2026-11",
+            "revenueNt": 7171290000,
+            "yoyPercent": 411.8408825204593,
+            "revenueWeightPercent": 100,
+            "simpleYoyContributionPercentPoints": 411.84,
+            "revenueWeightedYoyContributionPercentPoints": 411.84
+          },
           {
             "ticker": "2337",
             "name": "Macronix",
@@ -17260,16 +17312,6 @@
           {
             "ticker": "2451",
             "name": "Transcend",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "3006",
-            "name": "ESMT",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -17887,10 +17929,10 @@
       },
       "Test & Inspection Equipment": {
         "month": "2026-11",
-        "aggregateRevenueNt": 1071163000,
-        "simpleYoyPercent": 31.78,
-        "revenueWeightedYoyPercent": 31.78,
-        "reportingCompanies": 1,
+        "aggregateRevenueNt": 1346846000,
+        "simpleYoyPercent": 32.43,
+        "revenueWeightedYoyPercent": 32.05,
+        "reportingCompanies": 2,
         "companies": [
           {
             "ticker": "3030",
@@ -17898,9 +17940,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 1071163000,
             "yoyPercent": 31.778193597120268,
-            "revenueWeightPercent": 100,
-            "simpleYoyContributionPercentPoints": 31.78,
-            "revenueWeightedYoyContributionPercentPoints": 31.78
+            "revenueWeightPercent": 79.53,
+            "simpleYoyContributionPercentPoints": 15.89,
+            "revenueWeightedYoyContributionPercentPoints": 25.27
+          },
+          {
+            "ticker": "6830",
+            "name": "MSS",
+            "reportingMonth": "2026-11",
+            "revenueNt": 275683000,
+            "yoyPercent": 33.0876105511142,
+            "revenueWeightPercent": 20.47,
+            "simpleYoyContributionPercentPoints": 16.54,
+            "revenueWeightedYoyContributionPercentPoints": 6.77
           },
           {
             "ticker": "2360",
@@ -17965,16 +18017,6 @@
           {
             "ticker": "6706",
             "name": "FitTech",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "6830",
-            "name": "MSS",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -18343,11 +18385,21 @@
       },
       "Logic IC Design": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 7171290000,
+        "simpleYoyPercent": 411.84,
+        "revenueWeightedYoyPercent": 411.84,
+        "reportingCompanies": 1,
         "companies": [
+          {
+            "ticker": "3006",
+            "name": "ESMT",
+            "reportingMonth": "2026-11",
+            "revenueNt": 7171290000,
+            "yoyPercent": 411.8408825204593,
+            "revenueWeightPercent": 100,
+            "simpleYoyContributionPercentPoints": 411.84,
+            "revenueWeightedYoyContributionPercentPoints": 411.84
+          },
           {
             "ticker": "2388",
             "name": "VIA",
@@ -18371,16 +18423,6 @@
           {
             "ticker": "2454",
             "name": "MediaTek",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "3006",
-            "name": "ESMT",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -18492,11 +18534,31 @@
       },
       "LED & Optoelectronics": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 293627000,
+        "simpleYoyPercent": 8.69,
+        "revenueWeightedYoyPercent": 20.04,
+        "reportingCompanies": 2,
         "companies": [
+          {
+            "ticker": "3591",
+            "name": "EDISON OPTO",
+            "reportingMonth": "2026-11",
+            "revenueNt": 235731000,
+            "yoyPercent": 27.434561200549243,
+            "revenueWeightPercent": 80.28,
+            "simpleYoyContributionPercentPoints": 13.72,
+            "revenueWeightedYoyContributionPercentPoints": 22.03
+          },
+          {
+            "ticker": "6164",
+            "name": "LEDTECH",
+            "reportingMonth": "2026-11",
+            "revenueNt": 57896000,
+            "yoyPercent": -10.060274653576089,
+            "revenueWeightPercent": 19.72,
+            "simpleYoyContributionPercentPoints": -5.03,
+            "revenueWeightedYoyContributionPercentPoints": -1.98
+          },
           {
             "ticker": "2393",
             "name": "EVERLIGHT",
@@ -18588,16 +18650,6 @@
             "revenueWeightedYoyContributionPercentPoints": null
           },
           {
-            "ticker": "3591",
-            "name": "EDISON OPTO",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
             "ticker": "3714",
             "name": "ENNOSTAR",
             "reportingMonth": null,
@@ -18630,16 +18682,6 @@
           {
             "ticker": "5244",
             "name": "BRIGHTEK",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "6164",
-            "name": "LEDTECH",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -18730,11 +18772,31 @@
       },
       "Display & Optical Components": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 2083990000,
+        "simpleYoyPercent": 39.58,
+        "revenueWeightedYoyPercent": 27.94,
+        "reportingCompanies": 2,
         "companies": [
+          {
+            "ticker": "8215",
+            "name": "BMC",
+            "reportingMonth": "2026-11",
+            "revenueNt": 1657609000,
+            "yoyPercent": 19.881695576204308,
+            "revenueWeightPercent": 79.54,
+            "simpleYoyContributionPercentPoints": 9.94,
+            "revenueWeightedYoyContributionPercentPoints": 15.81
+          },
+          {
+            "ticker": "3168",
+            "name": "DATA IMAGE",
+            "reportingMonth": "2026-11",
+            "revenueNt": 426381000,
+            "yoyPercent": 59.273301855781014,
+            "revenueWeightPercent": 20.46,
+            "simpleYoyContributionPercentPoints": 29.64,
+            "revenueWeightedYoyContributionPercentPoints": 12.13
+          },
           {
             "ticker": "2409",
             "name": "AUO",
@@ -18798,16 +18860,6 @@
           {
             "ticker": "3149",
             "name": "G-TECH",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "3168",
-            "name": "DATA IMAGE",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -18938,16 +18990,6 @@
           {
             "ticker": "8105",
             "name": "GiantPlus",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "8215",
-            "name": "BMC",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -19215,20 +19257,20 @@
       },
       "Sensor & Imaging IC Design": {
         "month": "2026-11",
-        "aggregateRevenueNt": 0,
-        "simpleYoyPercent": null,
-        "revenueWeightedYoyPercent": null,
-        "reportingCompanies": 0,
+        "aggregateRevenueNt": 124361000,
+        "simpleYoyPercent": -34.91,
+        "revenueWeightedYoyPercent": -34.91,
+        "reportingCompanies": 1,
         "companies": [
           {
             "ticker": "3530",
             "name": "SOI",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
+            "reportingMonth": "2026-11",
+            "revenueNt": 124361000,
+            "yoyPercent": -34.91304188539219,
+            "revenueWeightPercent": 100,
+            "simpleYoyContributionPercentPoints": -34.91,
+            "revenueWeightedYoyContributionPercentPoints": -34.91
           },
           {
             "ticker": "6695",
