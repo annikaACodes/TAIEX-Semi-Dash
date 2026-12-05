@@ -4941,54 +4941,54 @@
         "ticker": "3008",
         "name": "LARGAN",
         "classification": "Sensors & Optical Modules",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 5845633000,
-        "momPercent": 1.1498865150222894,
-        "yoyPercent": -7.047648941801592,
-        "previousYoyPercent": -7.314368249667054,
-        "ytdYoyPercent": 0.9701562367048676,
-        "accelerationPercentPoints": 0.68,
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 4978890000,
+        "momPercent": -14.827188090665288,
+        "yoyPercent": -6.2838279281115765,
+        "previousYoyPercent": -7.047648941801592,
+        "ytdYoyPercent": 0.3167825872582852,
+        "accelerationPercentPoints": 0.52,
         "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 5845633000,
-            "priorPeriodRevenueNt": 5779179000,
-            "currentGrowthPercent": 1.15,
-            "previousGrowthPercent": 15.31,
-            "accelerationPercentPoints": -14.16,
+            "currentPeriodRevenueNt": 4978890000,
+            "priorPeriodRevenueNt": 5845633000,
+            "currentGrowthPercent": -14.83,
+            "previousGrowthPercent": 1.15,
+            "accelerationPercentPoints": -15.98,
             "direction": "decelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": 5845633000,
-            "priorPeriodRevenueNt": 6260810000,
-            "currentGrowthPercent": -6.63,
-            "previousGrowthPercent": -7.31,
-            "accelerationPercentPoints": 0.68,
+            "currentPeriodRevenueNt": 4978890000,
+            "priorPeriodRevenueNt": 5302915000,
+            "currentGrowthPercent": -6.11,
+            "previousGrowthPercent": -6.63,
+            "accelerationPercentPoints": 0.52,
             "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": 16636754000,
-            "priorPeriodRevenueNt": 13181833000,
-            "currentGrowthPercent": 26.21,
-            "previousGrowthPercent": -14.38,
-            "accelerationPercentPoints": 40.59,
+            "currentPeriodRevenueNt": 16603702000,
+            "priorPeriodRevenueNt": 13601084000,
+            "currentGrowthPercent": 22.08,
+            "previousGrowthPercent": -11.54,
+            "accelerationPercentPoints": 33.61,
             "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": 29818587000,
-            "priorPeriodRevenueNt": 31814070000,
-            "currentGrowthPercent": -6.27,
-            "previousGrowthPercent": 1.77,
-            "accelerationPercentPoints": -8.04,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 30204786000,
+            "priorPeriodRevenueNt": 31103846000,
+            "currentGrowthPercent": -2.89,
+            "previousGrowthPercent": -6.67,
+            "accelerationPercentPoints": 3.78,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 61632657000,
-            "priorPeriodRevenueNt": 61859762000,
-            "currentGrowthPercent": -0.37,
-            "previousGrowthPercent": 4.16,
-            "accelerationPercentPoints": -4.53,
+            "currentPeriodRevenueNt": 61308632000,
+            "priorPeriodRevenueNt": 61150341000,
+            "currentGrowthPercent": 0.26,
+            "previousGrowthPercent": 4.34,
+            "accelerationPercentPoints": -4.08,
             "direction": "decelerating"
           }
         }
@@ -22899,54 +22899,54 @@
         "name": "LARGAN",
         "classification": "Sensors & Optical Modules",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 4978890000,
+        "momPercent": -14.827188090665288,
+        "yoyPercent": -6.2838279281115765,
         "previousYoyPercent": -7.047648941801592,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": 0.3167825872582852,
+        "accelerationPercentPoints": 0.52,
+        "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 4978890000,
             "priorPeriodRevenueNt": 5845633000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -14.83,
             "previousGrowthPercent": 1.15,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -15.98,
+            "direction": "decelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 4978890000,
             "priorPeriodRevenueNt": 5302915000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -6.11,
             "previousGrowthPercent": -6.63,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 0.52,
+            "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 16603702000,
             "priorPeriodRevenueNt": 13601084000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 22.08,
             "previousGrowthPercent": -11.54,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 33.61,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 30204786000,
             "priorPeriodRevenueNt": 31103846000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -2.89,
             "previousGrowthPercent": -6.67,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 3.78,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 61308632000,
             "priorPeriodRevenueNt": 61150341000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 0.26,
             "previousGrowthPercent": 4.34,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -4.08,
+            "direction": "decelerating"
           }
         }
       },

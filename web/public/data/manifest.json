@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19827,
+  "revenueObservationCount": 19828,
   "companies": [
     {
       "id": 1,
@@ -1404,13 +1404,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 5845633000,
-      "latestMomPercent": 1.1498865150222894,
-      "latestYoyPercent": -7.047648941801592,
-      "latestYtdRevenueNt": 50705291000,
-      "latestYtdYoyPercent": 0.9701562367048676,
-      "latestPublicationTimestamp": "2026-11-05T15:45:10.855Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 4978890000,
+      "latestMomPercent": -14.827188090665288,
+      "latestYoyPercent": -6.2838279281115765,
+      "latestYtdRevenueNt": 55706742000,
+      "latestYtdYoyPercent": 0.3167825872582852,
+      "latestPublicationTimestamp": "2026-12-05T00:50:39.661Z",
       "restatementFlag": false
     },
     {
