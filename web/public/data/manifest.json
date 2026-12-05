@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19828,
+  "revenueObservationCount": 19830,
   "companies": [
     {
       "id": 1,
@@ -170,13 +170,13 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1305319612000,
-      "latestMomPercent": 12.660294264733395,
-      "latestYoyPercent": 45.730399518079835,
-      "latestYtdRevenueNt": 8975092122000,
-      "latestYtdYoyPercent": 40.39653744470115,
-      "latestPublicationTimestamp": "2026-11-05T15:45:10.855Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1260797140000,
+      "latestMomPercent": -3.410848315669067,
+      "latestYoyPercent": 49.3347405890423,
+      "latestYtdRevenueNt": 10235889261000,
+      "latestYtdYoyPercent": 41.439284689106294,
+      "latestPublicationTimestamp": "2026-12-05T08:56:38.261Z",
       "restatementFlag": false
     },
     {
@@ -363,13 +363,13 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 12036897000,
-      "latestMomPercent": -16.49774374792578,
-      "latestYoyPercent": -19.313482371953214,
-      "latestYtdRevenueNt": 125363893000,
-      "latestYtdYoyPercent": -2.434095659511296,
-      "latestPublicationTimestamp": "2026-11-05T15:45:10.855Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 12070498000,
+      "latestMomPercent": 0.2791500168191188,
+      "latestYoyPercent": -12.722622245109596,
+      "latestYtdRevenueNt": 137434391000,
+      "latestYtdYoyPercent": -3.4338793450810092,
+      "latestPublicationTimestamp": "2026-12-05T08:56:38.261Z",
       "restatementFlag": false
     },
     {
