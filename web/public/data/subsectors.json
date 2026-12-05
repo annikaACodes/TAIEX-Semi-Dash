@@ -4574,10 +4574,10 @@
       },
       {
         "month": "2026-11",
-        "aggregateRevenueNt": 92000645000,
-        "simpleYoyPercent": 263.59,
-        "revenueWeightedYoyPercent": 314.68,
-        "reportingCompanies": 5
+        "aggregateRevenueNt": 93154278000,
+        "simpleYoyPercent": 238.46,
+        "revenueWeightedYoyPercent": 312.18,
+        "reportingCompanies": 6
       }
     ],
     "Wafer & Process Materials": [
@@ -8687,10 +8687,10 @@
       },
       {
         "month": "2026-11",
-        "aggregateRevenueNt": 12822274000,
-        "simpleYoyPercent": 153.79,
-        "revenueWeightedYoyPercent": 266.58,
-        "reportingCompanies": 4
+        "aggregateRevenueNt": 13975907000,
+        "simpleYoyPercent": 145.6,
+        "revenueWeightedYoyPercent": 253.89,
+        "reportingCompanies": 5
       }
     ],
     "LED & Optoelectronics": [
@@ -13848,9 +13848,9 @@
       },
       "Memory": {
         "month": "mix",
-        "aggregateRevenueNt": 114735021000,
-        "simpleYoyPercent": 218.19,
-        "revenueWeightedYoyPercent": 284.99,
+        "aggregateRevenueNt": 114589804000,
+        "simpleYoyPercent": 213.89,
+        "revenueWeightedYoyPercent": 284.72,
         "reportingCompanies": 10,
         "companies": [
           {
@@ -13859,9 +13859,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 47328491000,
             "yoyPercent": 365.43136084648467,
-            "revenueWeightPercent": 41.25,
+            "revenueWeightPercent": 41.3,
             "simpleYoyContributionPercentPoints": 36.54,
-            "revenueWeightedYoyContributionPercentPoints": 150.74
+            "revenueWeightedYoyContributionPercentPoints": 150.93
           },
           {
             "ticker": "2344",
@@ -13869,9 +13869,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 30520196000,
             "yoyPercent": 253.67007406049458,
-            "revenueWeightPercent": 26.6,
+            "revenueWeightPercent": 26.63,
             "simpleYoyContributionPercentPoints": 25.37,
-            "revenueWeightedYoyContributionPercentPoints": 67.48
+            "revenueWeightedYoyContributionPercentPoints": 67.56
           },
           {
             "ticker": "2337",
@@ -13879,9 +13879,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 8413362000,
             "yoyPercent": 217.1919858274479,
-            "revenueWeightPercent": 7.33,
+            "revenueWeightPercent": 7.34,
             "simpleYoyContributionPercentPoints": 21.72,
-            "revenueWeightedYoyContributionPercentPoints": 15.93
+            "revenueWeightedYoyContributionPercentPoints": 15.95
           },
           {
             "ticker": "6770",
@@ -13889,9 +13889,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 8027766000,
             "yoyPercent": 94.18661664949624,
-            "revenueWeightPercent": 7,
+            "revenueWeightPercent": 7.01,
             "simpleYoyContributionPercentPoints": 9.42,
-            "revenueWeightedYoyContributionPercentPoints": 6.59
+            "revenueWeightedYoyContributionPercentPoints": 6.6
           },
           {
             "ticker": "3006",
@@ -13899,9 +13899,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 7171290000,
             "yoyPercent": 411.8408825204593,
-            "revenueWeightPercent": 6.25,
+            "revenueWeightPercent": 6.26,
             "simpleYoyContributionPercentPoints": 41.18,
-            "revenueWeightedYoyContributionPercentPoints": 25.74
+            "revenueWeightedYoyContributionPercentPoints": 25.77
           },
           {
             "ticker": "2451",
@@ -13911,7 +13911,7 @@
             "yoyPercent": 93.36232875628816,
             "revenueWeightPercent": 3.41,
             "simpleYoyContributionPercentPoints": 9.34,
-            "revenueWeightedYoyContributionPercentPoints": 3.18
+            "revenueWeightedYoyContributionPercentPoints": 3.19
           },
           {
             "ticker": "8271",
@@ -13921,7 +13921,7 @@
             "yoyPercent": 193.65931507858522,
             "revenueWeightPercent": 2.68,
             "simpleYoyContributionPercentPoints": 19.37,
-            "revenueWeightedYoyContributionPercentPoints": 5.18
+            "revenueWeightedYoyContributionPercentPoints": 5.19
           },
           {
             "ticker": "4967",
@@ -13931,7 +13931,7 @@
             "yoyPercent": 159.3995435550978,
             "revenueWeightPercent": 2.49,
             "simpleYoyContributionPercentPoints": 15.94,
-            "revenueWeightedYoyContributionPercentPoints": 3.97
+            "revenueWeightedYoyContributionPercentPoints": 3.98
           },
           {
             "ticker": "3135",
@@ -13946,12 +13946,12 @@
           {
             "ticker": "6531",
             "name": "AP Memory",
-            "reportingMonth": "2026-10",
-            "revenueNt": 1298850000,
-            "yoyPercent": 155.8579322164111,
-            "revenueWeightPercent": 1.13,
-            "simpleYoyContributionPercentPoints": 15.59,
-            "revenueWeightedYoyContributionPercentPoints": 1.76
+            "reportingMonth": "2026-11",
+            "revenueNt": 1153633000,
+            "yoyPercent": 112.81639760994246,
+            "revenueWeightPercent": 1.01,
+            "simpleYoyContributionPercentPoints": 11.28,
+            "revenueWeightedYoyContributionPercentPoints": 1.14
           }
         ]
       },
@@ -14969,9 +14969,9 @@
       },
       "Logic IC Design": {
         "month": "mix",
-        "aggregateRevenueNt": 72084130000,
-        "simpleYoyPercent": 55.77,
-        "revenueWeightedYoyPercent": 54.86,
+        "aggregateRevenueNt": 71938913000,
+        "simpleYoyPercent": 52.7,
+        "revenueWeightedYoyPercent": 53.97,
         "reportingCompanies": 14,
         "companies": [
           {
@@ -14980,9 +14980,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 55025656000,
             "yoyPercent": 5.765176122338701,
-            "revenueWeightPercent": 76.34,
+            "revenueWeightPercent": 76.49,
             "simpleYoyContributionPercentPoints": 0.41,
-            "revenueWeightedYoyContributionPercentPoints": 4.4
+            "revenueWeightedYoyContributionPercentPoints": 4.41
           },
           {
             "ticker": "3006",
@@ -14990,9 +14990,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 7171290000,
             "yoyPercent": 411.8408825204593,
-            "revenueWeightPercent": 9.95,
+            "revenueWeightPercent": 9.97,
             "simpleYoyContributionPercentPoints": 29.42,
-            "revenueWeightedYoyContributionPercentPoints": 40.97
+            "revenueWeightedYoyContributionPercentPoints": 41.05
           },
           {
             "ticker": "4919",
@@ -15000,7 +15000,7 @@
             "reportingMonth": "2026-11",
             "revenueNt": 3301701000,
             "yoyPercent": 43.996854635487495,
-            "revenueWeightPercent": 4.58,
+            "revenueWeightPercent": 4.59,
             "simpleYoyContributionPercentPoints": 3.14,
             "revenueWeightedYoyContributionPercentPoints": 2.02
           },
@@ -15010,19 +15010,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 2106515000,
             "yoyPercent": 150.68964450283713,
-            "revenueWeightPercent": 2.92,
+            "revenueWeightPercent": 2.93,
             "simpleYoyContributionPercentPoints": 10.76,
-            "revenueWeightedYoyContributionPercentPoints": 4.4
+            "revenueWeightedYoyContributionPercentPoints": 4.41
           },
           {
             "ticker": "6531",
             "name": "AP Memory",
-            "reportingMonth": "2026-10",
-            "revenueNt": 1298850000,
-            "yoyPercent": 155.8579322164111,
-            "revenueWeightPercent": 1.8,
-            "simpleYoyContributionPercentPoints": 11.13,
-            "revenueWeightedYoyContributionPercentPoints": 2.81
+            "reportingMonth": "2026-11",
+            "revenueNt": 1153633000,
+            "yoyPercent": 112.81639760994246,
+            "revenueWeightPercent": 1.6,
+            "simpleYoyContributionPercentPoints": 8.06,
+            "revenueWeightedYoyContributionPercentPoints": 1.81
           },
           {
             "ticker": "2388",
@@ -17383,10 +17383,10 @@
       },
       "Memory": {
         "month": "2026-11",
-        "aggregateRevenueNt": 92000645000,
-        "simpleYoyPercent": 263.59,
-        "revenueWeightedYoyPercent": 314.68,
-        "reportingCompanies": 5,
+        "aggregateRevenueNt": 93154278000,
+        "simpleYoyPercent": 238.46,
+        "revenueWeightedYoyPercent": 312.18,
+        "reportingCompanies": 6,
         "companies": [
           {
             "ticker": "2408",
@@ -17394,9 +17394,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 47328491000,
             "yoyPercent": 365.43136084648467,
-            "revenueWeightPercent": 51.44,
-            "simpleYoyContributionPercentPoints": 73.09,
-            "revenueWeightedYoyContributionPercentPoints": 187.99
+            "revenueWeightPercent": 50.81,
+            "simpleYoyContributionPercentPoints": 60.91,
+            "revenueWeightedYoyContributionPercentPoints": 185.66
           },
           {
             "ticker": "2344",
@@ -17404,9 +17404,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 30520196000,
             "yoyPercent": 253.67007406049458,
-            "revenueWeightPercent": 33.17,
-            "simpleYoyContributionPercentPoints": 50.73,
-            "revenueWeightedYoyContributionPercentPoints": 84.15
+            "revenueWeightPercent": 32.76,
+            "simpleYoyContributionPercentPoints": 42.28,
+            "revenueWeightedYoyContributionPercentPoints": 83.11
           },
           {
             "ticker": "3006",
@@ -17414,9 +17414,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 7171290000,
             "yoyPercent": 411.8408825204593,
-            "revenueWeightPercent": 7.79,
-            "simpleYoyContributionPercentPoints": 82.37,
-            "revenueWeightedYoyContributionPercentPoints": 32.1
+            "revenueWeightPercent": 7.7,
+            "simpleYoyContributionPercentPoints": 68.64,
+            "revenueWeightedYoyContributionPercentPoints": 31.7
           },
           {
             "ticker": "2451",
@@ -17424,9 +17424,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 3911426000,
             "yoyPercent": 93.36232875628816,
-            "revenueWeightPercent": 4.25,
-            "simpleYoyContributionPercentPoints": 18.67,
-            "revenueWeightedYoyContributionPercentPoints": 3.97
+            "revenueWeightPercent": 4.2,
+            "simpleYoyContributionPercentPoints": 15.56,
+            "revenueWeightedYoyContributionPercentPoints": 3.92
           },
           {
             "ticker": "8271",
@@ -17434,9 +17434,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 3069242000,
             "yoyPercent": 193.65931507858522,
-            "revenueWeightPercent": 3.34,
-            "simpleYoyContributionPercentPoints": 38.73,
-            "revenueWeightedYoyContributionPercentPoints": 6.46
+            "revenueWeightPercent": 3.29,
+            "simpleYoyContributionPercentPoints": 32.28,
+            "revenueWeightedYoyContributionPercentPoints": 6.38
+          },
+          {
+            "ticker": "6531",
+            "name": "AP Memory",
+            "reportingMonth": "2026-11",
+            "revenueNt": 1153633000,
+            "yoyPercent": 112.81639760994246,
+            "revenueWeightPercent": 1.24,
+            "simpleYoyContributionPercentPoints": 18.8,
+            "revenueWeightedYoyContributionPercentPoints": 1.4
           },
           {
             "ticker": "2337",
@@ -17461,16 +17471,6 @@
           {
             "ticker": "4967",
             "name": "TEAM",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "6531",
-            "name": "AP Memory",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -18504,10 +18504,10 @@
       },
       "Logic IC Design": {
         "month": "2026-11",
-        "aggregateRevenueNt": 12822274000,
-        "simpleYoyPercent": 153.79,
-        "revenueWeightedYoyPercent": 266.58,
-        "reportingCompanies": 4,
+        "aggregateRevenueNt": 13975907000,
+        "simpleYoyPercent": 145.6,
+        "revenueWeightedYoyPercent": 253.89,
+        "reportingCompanies": 5,
         "companies": [
           {
             "ticker": "3006",
@@ -18515,9 +18515,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 7171290000,
             "yoyPercent": 411.8408825204593,
-            "revenueWeightPercent": 55.93,
-            "simpleYoyContributionPercentPoints": 102.96,
-            "revenueWeightedYoyContributionPercentPoints": 230.34
+            "revenueWeightPercent": 51.31,
+            "simpleYoyContributionPercentPoints": 82.37,
+            "revenueWeightedYoyContributionPercentPoints": 211.32
           },
           {
             "ticker": "4919",
@@ -18525,9 +18525,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 3301701000,
             "yoyPercent": 43.996854635487495,
-            "revenueWeightPercent": 25.75,
-            "simpleYoyContributionPercentPoints": 11,
-            "revenueWeightedYoyContributionPercentPoints": 11.33
+            "revenueWeightPercent": 23.62,
+            "simpleYoyContributionPercentPoints": 8.8,
+            "revenueWeightedYoyContributionPercentPoints": 10.39
           },
           {
             "ticker": "5274",
@@ -18535,9 +18535,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 2106515000,
             "yoyPercent": 150.68964450283713,
-            "revenueWeightPercent": 16.43,
-            "simpleYoyContributionPercentPoints": 37.67,
-            "revenueWeightedYoyContributionPercentPoints": 24.76
+            "revenueWeightPercent": 15.07,
+            "simpleYoyContributionPercentPoints": 30.14,
+            "revenueWeightedYoyContributionPercentPoints": 22.71
+          },
+          {
+            "ticker": "6531",
+            "name": "AP Memory",
+            "reportingMonth": "2026-11",
+            "revenueNt": 1153633000,
+            "yoyPercent": 112.81639760994246,
+            "revenueWeightPercent": 8.25,
+            "simpleYoyContributionPercentPoints": 22.56,
+            "revenueWeightedYoyContributionPercentPoints": 9.31
           },
           {
             "ticker": "5471",
@@ -18545,9 +18555,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 242768000,
             "yoyPercent": 8.652142000393848,
-            "revenueWeightPercent": 1.89,
-            "simpleYoyContributionPercentPoints": 2.16,
-            "revenueWeightedYoyContributionPercentPoints": 0.16
+            "revenueWeightPercent": 1.74,
+            "simpleYoyContributionPercentPoints": 1.73,
+            "revenueWeightedYoyContributionPercentPoints": 0.15
           },
           {
             "ticker": "2388",
@@ -18622,16 +18632,6 @@
           {
             "ticker": "6243",
             "name": "ENE",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "6531",
-            "name": "AP Memory",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,

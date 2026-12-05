@@ -1,5 +1,5 @@
 {
-  "generatedDateTaipei": "2026-12-05",
+  "generatedDateTaipei": "2026-12-06",
   "latestRevenueMonth": "2026-11",
   "targetReportingMonth": "2026-11",
   "exchangeRateHistory": {
@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19830,
+  "revenueObservationCount": 19831,
   "companies": [
     {
       "id": 1,
@@ -4147,13 +4147,13 @@
         "Memory",
         "Logic IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1298850000,
-      "latestMomPercent": 9.264219448753453,
-      "latestYoyPercent": 155.8579322164111,
-      "latestYtdRevenueNt": 9087065000,
-      "latestYtdYoyPercent": 111.89161169851586,
-      "latestPublicationTimestamp": "2026-11-05T15:45:10.855Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1153633000,
+      "latestMomPercent": -11.180428840897717,
+      "latestYoyPercent": 112.81639760994246,
+      "latestYtdRevenueNt": 10240698000,
+      "latestYtdYoyPercent": 111.99538858652393,
+      "latestPublicationTimestamp": "2026-12-05T17:53:53.840Z",
       "restatementFlag": false
     },
     {
