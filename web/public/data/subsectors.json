@@ -461,10 +461,10 @@
       },
       {
         "month": "2026-11",
-        "aggregateRevenueNt": 6356928000,
-        "simpleYoyPercent": 18.25,
-        "revenueWeightedYoyPercent": 16.68,
-        "reportingCompanies": 3
+        "aggregateRevenueNt": 7373613000,
+        "simpleYoyPercent": 15.59,
+        "revenueWeightedYoyPercent": 15.42,
+        "reportingCompanies": 4
       }
     ],
     "Precision Mechanics": [
@@ -3203,10 +3203,10 @@
       },
       {
         "month": "2026-11",
-        "aggregateRevenueNt": 1578245000,
-        "simpleYoyPercent": 25.33,
-        "revenueWeightedYoyPercent": 20.37,
-        "reportingCompanies": 2
+        "aggregateRevenueNt": 1952523000,
+        "simpleYoyPercent": 13.91,
+        "revenueWeightedYoyPercent": 14.75,
+        "reportingCompanies": 3
       }
     ],
     "Interconnect": [
@@ -12347,9 +12347,9 @@
     "mix": {
       "Power & Thermal Components": {
         "month": "mix",
-        "aggregateRevenueNt": 94716676000,
-        "simpleYoyPercent": 59.67,
-        "revenueWeightedYoyPercent": 30.41,
+        "aggregateRevenueNt": 94716989000,
+        "simpleYoyPercent": 59.84,
+        "revenueWeightedYoyPercent": 30.45,
         "reportingCompanies": 22,
         "companies": [
           {
@@ -12445,12 +12445,12 @@
           {
             "ticker": "3015",
             "name": "FSP",
-            "reportingMonth": "2026-10",
-            "revenueNt": 1016372000,
-            "yoyPercent": 3.895896796352708,
+            "reportingMonth": "2026-11",
+            "revenueNt": 1016685000,
+            "yoyPercent": 7.588446690709605,
             "revenueWeightPercent": 1.07,
-            "simpleYoyContributionPercentPoints": 0.18,
-            "revenueWeightedYoyContributionPercentPoints": 0.04
+            "simpleYoyContributionPercentPoints": 0.34,
+            "revenueWeightedYoyContributionPercentPoints": 0.08
           },
           {
             "ticker": "2457",
@@ -13261,9 +13261,9 @@
       },
       "Passive Components": {
         "month": "mix",
-        "aggregateRevenueNt": 31123492000,
-        "simpleYoyPercent": 42.2,
-        "revenueWeightedYoyPercent": 50.33,
+        "aggregateRevenueNt": 31062705000,
+        "simpleYoyPercent": 41.27,
+        "revenueWeightedYoyPercent": 50.22,
         "reportingCompanies": 17,
         "companies": [
           {
@@ -13272,9 +13272,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 17597421000,
             "yoyPercent": 55.00975999915437,
-            "revenueWeightPercent": 56.54,
+            "revenueWeightPercent": 56.65,
             "simpleYoyContributionPercentPoints": 3.24,
-            "revenueWeightedYoyContributionPercentPoints": 31.1
+            "revenueWeightedYoyContributionPercentPoints": 31.16
           },
           {
             "ticker": "2492",
@@ -13282,9 +13282,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 4470082000,
             "yoyPercent": 57.111134230197685,
-            "revenueWeightPercent": 14.36,
+            "revenueWeightPercent": 14.39,
             "simpleYoyContributionPercentPoints": 3.36,
-            "revenueWeightedYoyContributionPercentPoints": 8.2
+            "revenueWeightedYoyContributionPercentPoints": 8.22
           },
           {
             "ticker": "3026",
@@ -13292,9 +13292,9 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1431792000,
             "yoyPercent": 33.350718633813415,
-            "revenueWeightPercent": 4.6,
+            "revenueWeightPercent": 4.61,
             "simpleYoyContributionPercentPoints": 1.96,
-            "revenueWeightedYoyContributionPercentPoints": 1.53
+            "revenueWeightedYoyContributionPercentPoints": 1.54
           },
           {
             "ticker": "3042",
@@ -13302,7 +13302,7 @@
             "reportingMonth": "2026-11",
             "revenueNt": 1395195000,
             "yoyPercent": 18.86888421999683,
-            "revenueWeightPercent": 4.48,
+            "revenueWeightPercent": 4.49,
             "simpleYoyContributionPercentPoints": 1.11,
             "revenueWeightedYoyContributionPercentPoints": 0.85
           },
@@ -13312,7 +13312,7 @@
             "reportingMonth": "2026-10",
             "revenueNt": 1379329000,
             "yoyPercent": 60.61793461300194,
-            "revenueWeightPercent": 4.43,
+            "revenueWeightPercent": 4.44,
             "simpleYoyContributionPercentPoints": 3.57,
             "revenueWeightedYoyContributionPercentPoints": 2.69
           },
@@ -13324,7 +13324,7 @@
             "yoyPercent": 53.61965454055413,
             "revenueWeightPercent": 2.73,
             "simpleYoyContributionPercentPoints": 3.15,
-            "revenueWeightedYoyContributionPercentPoints": 1.46
+            "revenueWeightedYoyContributionPercentPoints": 1.47
           },
           {
             "ticker": "2428",
@@ -13359,12 +13359,12 @@
           {
             "ticker": "6449",
             "name": "APAQ",
-            "reportingMonth": "2026-10",
-            "revenueNt": 435065000,
-            "yoyPercent": 6.806615619913635,
-            "revenueWeightPercent": 1.4,
-            "simpleYoyContributionPercentPoints": 0.4,
-            "revenueWeightedYoyContributionPercentPoints": 0.1
+            "reportingMonth": "2026-11",
+            "revenueNt": 374278000,
+            "yoyPercent": -8.933685324638986,
+            "revenueWeightPercent": 1.2,
+            "simpleYoyContributionPercentPoints": -0.53,
+            "revenueWeightedYoyContributionPercentPoints": -0.11
           },
           {
             "ticker": "2413",
@@ -15882,10 +15882,10 @@
     "2026-11": {
       "Power & Thermal Components": {
         "month": "2026-11",
-        "aggregateRevenueNt": 6356928000,
-        "simpleYoyPercent": 18.25,
-        "revenueWeightedYoyPercent": 16.68,
-        "reportingCompanies": 3,
+        "aggregateRevenueNt": 7373613000,
+        "simpleYoyPercent": 15.59,
+        "revenueWeightedYoyPercent": 15.42,
+        "reportingCompanies": 4,
         "companies": [
           {
             "ticker": "6412",
@@ -15893,9 +15893,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 2431128000,
             "yoyPercent": -5.58678548668401,
-            "revenueWeightPercent": 38.24,
-            "simpleYoyContributionPercentPoints": -1.86,
-            "revenueWeightedYoyContributionPercentPoints": -2.14
+            "revenueWeightPercent": 32.97,
+            "simpleYoyContributionPercentPoints": -1.4,
+            "revenueWeightedYoyContributionPercentPoints": -1.84
           },
           {
             "ticker": "2421",
@@ -15903,9 +15903,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 2075591000,
             "yoyPercent": 35.326709537262275,
-            "revenueWeightPercent": 32.65,
-            "simpleYoyContributionPercentPoints": 11.78,
-            "revenueWeightedYoyContributionPercentPoints": 11.53
+            "revenueWeightPercent": 28.15,
+            "simpleYoyContributionPercentPoints": 8.83,
+            "revenueWeightedYoyContributionPercentPoints": 9.94
           },
           {
             "ticker": "6781",
@@ -15913,9 +15913,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 1850209000,
             "yoyPercent": 25.013192469515428,
-            "revenueWeightPercent": 29.11,
-            "simpleYoyContributionPercentPoints": 8.34,
-            "revenueWeightedYoyContributionPercentPoints": 7.28
+            "revenueWeightPercent": 25.09,
+            "simpleYoyContributionPercentPoints": 6.25,
+            "revenueWeightedYoyContributionPercentPoints": 6.28
+          },
+          {
+            "ticker": "3015",
+            "name": "FSP",
+            "reportingMonth": "2026-11",
+            "revenueNt": 1016685000,
+            "yoyPercent": 7.588446690709605,
+            "revenueWeightPercent": 13.79,
+            "simpleYoyContributionPercentPoints": 1.9,
+            "revenueWeightedYoyContributionPercentPoints": 1.05
           },
           {
             "ticker": "1471",
@@ -15960,16 +15970,6 @@
           {
             "ticker": "2457",
             "name": "PHIHONG",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "3015",
-            "name": "FSP",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,
@@ -16796,10 +16796,10 @@
       },
       "Passive Components": {
         "month": "2026-11",
-        "aggregateRevenueNt": 1578245000,
-        "simpleYoyPercent": 25.33,
-        "revenueWeightedYoyPercent": 20.37,
-        "reportingCompanies": 2,
+        "aggregateRevenueNt": 1952523000,
+        "simpleYoyPercent": 13.91,
+        "revenueWeightedYoyPercent": 14.75,
+        "reportingCompanies": 3,
         "companies": [
           {
             "ticker": "3042",
@@ -16807,9 +16807,19 @@
             "reportingMonth": "2026-11",
             "revenueNt": 1395195000,
             "yoyPercent": 18.86888421999683,
-            "revenueWeightPercent": 88.4,
-            "simpleYoyContributionPercentPoints": 9.43,
-            "revenueWeightedYoyContributionPercentPoints": 16.68
+            "revenueWeightPercent": 71.46,
+            "simpleYoyContributionPercentPoints": 6.29,
+            "revenueWeightedYoyContributionPercentPoints": 13.48
+          },
+          {
+            "ticker": "6449",
+            "name": "APAQ",
+            "reportingMonth": "2026-11",
+            "revenueNt": 374278000,
+            "yoyPercent": -8.933685324638986,
+            "revenueWeightPercent": 19.17,
+            "simpleYoyContributionPercentPoints": -2.98,
+            "revenueWeightedYoyContributionPercentPoints": -1.71
           },
           {
             "ticker": "2483",
@@ -16817,9 +16827,9 @@
             "reportingMonth": "2026-11",
             "revenueNt": 183050000,
             "yoyPercent": 31.788303563071917,
-            "revenueWeightPercent": 11.6,
-            "simpleYoyContributionPercentPoints": 15.89,
-            "revenueWeightedYoyContributionPercentPoints": 3.69
+            "revenueWeightPercent": 9.38,
+            "simpleYoyContributionPercentPoints": 10.6,
+            "revenueWeightedYoyContributionPercentPoints": 2.98
           },
           {
             "ticker": "2327",
@@ -16924,16 +16934,6 @@
           {
             "ticker": "6224",
             "name": "PTTC.",
-            "reportingMonth": null,
-            "revenueNt": null,
-            "yoyPercent": null,
-            "revenueWeightPercent": null,
-            "simpleYoyContributionPercentPoints": null,
-            "revenueWeightedYoyContributionPercentPoints": null
-          },
-          {
-            "ticker": "6449",
-            "name": "APAQ",
             "reportingMonth": null,
             "revenueNt": null,
             "yoyPercent": null,

@@ -1,5 +1,5 @@
 {
-  "generatedDateTaipei": "2026-12-06",
+  "generatedDateTaipei": "2026-12-07",
   "latestRevenueMonth": "2026-11",
   "targetReportingMonth": "2026-11",
   "exchangeRateHistory": {
@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19831,
+  "revenueObservationCount": 19833,
   "companies": [
     {
       "id": 1,
@@ -1469,13 +1469,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1016372000,
-      "latestMomPercent": -0.014657837860703321,
-      "latestYoyPercent": 3.895896796352708,
-      "latestYtdRevenueNt": 10549342000,
-      "latestYtdYoyPercent": -5.7516014739760815,
-      "latestPublicationTimestamp": "2026-11-06T17:24:14.987Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1016685000,
+      "latestMomPercent": 0.030795810982592986,
+      "latestYoyPercent": 7.588446690709605,
+      "latestYtdRevenueNt": 11566027000,
+      "latestYtdYoyPercent": -4.713051513325559,
+      "latestPublicationTimestamp": "2026-12-06T16:33:14.325Z",
       "restatementFlag": false
     },
     {
@@ -4034,13 +4034,13 @@
       "classifications": [
         "Passive Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 435065000,
-      "latestMomPercent": -14.331650415084829,
-      "latestYoyPercent": 6.806615619913635,
-      "latestYtdRevenueNt": 4410596000,
-      "latestYtdYoyPercent": 22.098672847734186,
-      "latestPublicationTimestamp": "2026-11-06T17:24:14.987Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 374278000,
+      "latestMomPercent": -13.97193522806937,
+      "latestYoyPercent": -8.933685324638986,
+      "latestYtdRevenueNt": 4784874000,
+      "latestYtdYoyPercent": 18.928615102567136,
+      "latestPublicationTimestamp": "2026-12-06T16:33:14.325Z",
       "restatementFlag": false
     },
     {
