@@ -1806,54 +1806,54 @@
         "ticker": "2379",
         "name": "RT",
         "classification": "Connectivity & Interface IC Design",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 11973494000,
-        "momPercent": -3.2642621964367846,
-        "yoyPercent": 32.11121069583314,
-        "previousYoyPercent": 23.353298366288925,
-        "ytdYoyPercent": 17.243146153451004,
-        "accelerationPercentPoints": 8.76,
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 13780816000,
+        "momPercent": 15.094357586849753,
+        "yoyPercent": 55.147332828515154,
+        "previousYoyPercent": 32.11121069583314,
+        "ytdYoyPercent": 20.186838389666445,
+        "accelerationPercentPoints": 23.04,
         "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 11973494000,
-            "priorPeriodRevenueNt": 12377529000,
-            "currentGrowthPercent": -3.26,
-            "previousGrowthPercent": -0.65,
-            "accelerationPercentPoints": -2.61,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 13780816000,
+            "priorPeriodRevenueNt": 11973494000,
+            "currentGrowthPercent": 15.09,
+            "previousGrowthPercent": -3.26,
+            "accelerationPercentPoints": 18.36,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": 11973494000,
-            "priorPeriodRevenueNt": 9063193000,
-            "currentGrowthPercent": 32.11,
-            "previousGrowthPercent": 23.35,
-            "accelerationPercentPoints": 8.76,
+            "currentPeriodRevenueNt": 13780816000,
+            "priorPeriodRevenueNt": 8882406000,
+            "currentGrowthPercent": 55.15,
+            "previousGrowthPercent": 32.11,
+            "accelerationPercentPoints": 23.04,
             "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": 36810156000,
-            "priorPeriodRevenueNt": 37729255000,
-            "currentGrowthPercent": -2.44,
-            "previousGrowthPercent": 6.09,
-            "accelerationPercentPoints": -8.52,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 38131839000,
+            "priorPeriodRevenueNt": 37664868000,
+            "currentGrowthPercent": 1.24,
+            "previousGrowthPercent": 0.16,
+            "accelerationPercentPoints": 1.08,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": 74539411000,
-            "priorPeriodRevenueNt": 66356944000,
-            "currentGrowthPercent": 12.33,
-            "previousGrowthPercent": 12.4,
-            "accelerationPercentPoints": -0.07,
+            "currentPeriodRevenueNt": 75796707000,
+            "priorPeriodRevenueNt": 69998058000,
+            "currentGrowthPercent": 8.28,
+            "previousGrowthPercent": 21.43,
+            "accelerationPercentPoints": -13.15,
             "direction": "decelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 140896355000,
-            "priorPeriodRevenueNt": 122888391000,
-            "currentGrowthPercent": 14.65,
-            "previousGrowthPercent": 10.99,
-            "accelerationPercentPoints": 3.66,
+            "currentPeriodRevenueNt": 145794765000,
+            "priorPeriodRevenueNt": 123048742000,
+            "currentGrowthPercent": 18.49,
+            "previousGrowthPercent": 10.23,
+            "accelerationPercentPoints": 8.26,
             "direction": "accelerating"
           }
         }
@@ -19764,54 +19764,54 @@
         "name": "RT",
         "classification": "Connectivity & Interface IC Design",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 13780816000,
+        "momPercent": 15.094357586849753,
+        "yoyPercent": 55.147332828515154,
         "previousYoyPercent": 32.11121069583314,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": 20.186838389666445,
+        "accelerationPercentPoints": 23.04,
+        "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 13780816000,
             "priorPeriodRevenueNt": 11973494000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 15.09,
             "previousGrowthPercent": -3.26,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 18.36,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 13780816000,
             "priorPeriodRevenueNt": 8882406000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 55.15,
             "previousGrowthPercent": 32.11,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 23.04,
+            "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 38131839000,
             "priorPeriodRevenueNt": 37664868000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 1.24,
             "previousGrowthPercent": 0.16,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 1.08,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 75796707000,
             "priorPeriodRevenueNt": 69998058000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 8.28,
             "previousGrowthPercent": 21.43,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -13.15,
+            "direction": "decelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 145794765000,
             "priorPeriodRevenueNt": 123048742000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 18.49,
             "previousGrowthPercent": 10.23,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 8.26,
+            "direction": "accelerating"
           }
         }
       },

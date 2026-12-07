@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19833,
+  "revenueObservationCount": 19834,
   "companies": [
     {
       "id": 1,
@@ -523,13 +523,13 @@
       "classifications": [
         "Connectivity & Interface IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 11973494000,
-      "latestMomPercent": -3.2642621964367846,
-      "latestYoyPercent": 32.11121069583314,
-      "latestYtdRevenueNt": 123681074000,
-      "latestYtdYoyPercent": 17.243146153451004,
-      "latestPublicationTimestamp": "2026-11-06T02:14:44.867Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 13780816000,
+      "latestMomPercent": 15.094357586849753,
+      "latestYoyPercent": 55.147332828515154,
+      "latestYtdRevenueNt": 137461890000,
+      "latestYtdYoyPercent": 20.186838389666445,
+      "latestPublicationTimestamp": "2026-12-07T04:09:46.458Z",
       "restatementFlag": false
     },
     {
