@@ -967,6 +967,21 @@
       "sourceUrl": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_10.csv",
       "sourceReportDate": "2026-11-07",
       "sourceNoteTranslationStatus": null
+    },
+    {
+      "month": "2026-11",
+      "revenueNt": 1834163000,
+      "momPercent": -4.928604305926454,
+      "yoyPercent": -1.4047764441787758,
+      "cumulativeYtdRevenueNt": 20751946000,
+      "ytdYoyPercent": 1.3751878989991373,
+      "publicationTimestamp": "2026-12-07T16:05:13.631Z",
+      "restatementFlag": false,
+      "publicationTimestampBasis": "MOPS_ARCHIVE_FIRST_OBSERVED",
+      "sourceMarket": "sii",
+      "sourceUrl": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11.csv",
+      "sourceReportDate": "2026-12-07",
+      "sourceNoteTranslationStatus": null
     }
   ]
 }
