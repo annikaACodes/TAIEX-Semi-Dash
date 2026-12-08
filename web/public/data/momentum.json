@@ -10185,54 +10185,54 @@
         "ticker": "4912",
         "name": "Lemtech-KY",
         "classification": "Precision Mechanics",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 682457000,
-        "momPercent": -19.240063239310615,
-        "yoyPercent": 4.553936378176648,
-        "previousYoyPercent": 48.6928903864934,
-        "ytdYoyPercent": 29.38868309531591,
-        "accelerationPercentPoints": -44.14,
-        "direction": "decelerating",
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 856122000,
+        "momPercent": 25.447024501177363,
+        "yoyPercent": 25.1905740251954,
+        "previousYoyPercent": 4.553936378176648,
+        "ytdYoyPercent": 28.887599297337438,
+        "accelerationPercentPoints": 20.64,
+        "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 682457000,
-            "priorPeriodRevenueNt": 845044000,
-            "currentGrowthPercent": -19.24,
-            "previousGrowthPercent": 28.61,
-            "accelerationPercentPoints": -47.85,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 856122000,
+            "priorPeriodRevenueNt": 682457000,
+            "currentGrowthPercent": 25.45,
+            "previousGrowthPercent": -19.24,
+            "accelerationPercentPoints": 44.69,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": 682457000,
-            "priorPeriodRevenueNt": 652732000,
-            "currentGrowthPercent": 4.55,
-            "previousGrowthPercent": 48.69,
-            "accelerationPercentPoints": -44.14,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 856122000,
+            "priorPeriodRevenueNt": 683855000,
+            "currentGrowthPercent": 25.19,
+            "previousGrowthPercent": 4.55,
+            "accelerationPercentPoints": 20.64,
+            "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": 2184565000,
-            "priorPeriodRevenueNt": 1988023000,
-            "currentGrowthPercent": 9.89,
-            "previousGrowthPercent": 16.72,
-            "accelerationPercentPoints": -6.84,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 2383623000,
+            "priorPeriodRevenueNt": 2034842000,
+            "currentGrowthPercent": 17.14,
+            "previousGrowthPercent": 14.38,
+            "accelerationPercentPoints": 2.76,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": 4172588000,
-            "priorPeriodRevenueNt": 3632824000,
-            "currentGrowthPercent": 14.86,
-            "previousGrowthPercent": 19.3,
-            "accelerationPercentPoints": -4.44,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 4418465000,
+            "priorPeriodRevenueNt": 3559214000,
+            "currentGrowthPercent": 24.14,
+            "previousGrowthPercent": 9.07,
+            "accelerationPercentPoints": 15.07,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 7805412000,
-            "priorPeriodRevenueNt": 6160024000,
-            "currentGrowthPercent": 26.71,
-            "previousGrowthPercent": 12.35,
-            "accelerationPercentPoints": 14.36,
+            "currentPeriodRevenueNt": 7977679000,
+            "priorPeriodRevenueNt": 6305207000,
+            "currentGrowthPercent": 26.53,
+            "previousGrowthPercent": 12.76,
+            "accelerationPercentPoints": 13.77,
             "direction": "accelerating"
           }
         }
@@ -28143,54 +28143,54 @@
         "name": "Lemtech-KY",
         "classification": "Precision Mechanics",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 856122000,
+        "momPercent": 25.447024501177363,
+        "yoyPercent": 25.1905740251954,
         "previousYoyPercent": 4.553936378176648,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": 28.887599297337438,
+        "accelerationPercentPoints": 20.64,
+        "direction": "accelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 856122000,
             "priorPeriodRevenueNt": 682457000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 25.45,
             "previousGrowthPercent": -19.24,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 44.69,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 856122000,
             "priorPeriodRevenueNt": 683855000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 25.19,
             "previousGrowthPercent": 4.55,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 20.64,
+            "direction": "accelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 2383623000,
             "priorPeriodRevenueNt": 2034842000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 17.14,
             "previousGrowthPercent": 14.38,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 2.76,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 4418465000,
             "priorPeriodRevenueNt": 3559214000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 24.14,
             "previousGrowthPercent": 9.07,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 15.07,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 7977679000,
             "priorPeriodRevenueNt": 6305207000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 26.53,
             "previousGrowthPercent": 12.76,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 13.77,
+            "direction": "accelerating"
           }
         }
       },
