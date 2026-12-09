@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19945,
+  "revenueObservationCount": 19946,
   "companies": [
     {
       "id": 1,
@@ -2977,13 +2977,13 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 389854000,
-      "latestMomPercent": 0.2406676985894199,
-      "latestYoyPercent": -25.899188957505327,
-      "latestYtdRevenueNt": 4343474000,
-      "latestYtdYoyPercent": -12.039956192861576,
-      "latestPublicationTimestamp": "2026-11-10T03:25:48.030Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 412027000,
+      "latestMomPercent": 5.687513787212649,
+      "latestYoyPercent": -31.637036361072166,
+      "latestYtdRevenueNt": 4755501000,
+      "latestYtdYoyPercent": -14.17167790499165,
+      "latestPublicationTimestamp": "2026-12-09T02:03:57.075Z",
       "restatementFlag": false
     },
     {

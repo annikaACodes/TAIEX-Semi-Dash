@@ -10527,54 +10527,54 @@
         "ticker": "4942",
         "name": "Chia Chang",
         "classification": "Precision Mechanics",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 389854000,
-        "momPercent": 0.2406676985894199,
-        "yoyPercent": -25.899188957505327,
-        "previousYoyPercent": -27.640201087300316,
-        "ytdYoyPercent": -12.039956192861576,
-        "accelerationPercentPoints": 1.74,
-        "direction": "accelerating",
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 412027000,
+        "momPercent": 5.687513787212649,
+        "yoyPercent": -31.637036361072166,
+        "previousYoyPercent": -25.899188957505327,
+        "ytdYoyPercent": -14.17167790499165,
+        "accelerationPercentPoints": -5.74,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 389854000,
-            "priorPeriodRevenueNt": 388918000,
-            "currentGrowthPercent": 0.24,
-            "previousGrowthPercent": -5.17,
-            "accelerationPercentPoints": 5.41,
+            "currentPeriodRevenueNt": 412027000,
+            "priorPeriodRevenueNt": 389854000,
+            "currentGrowthPercent": 5.69,
+            "previousGrowthPercent": 0.24,
+            "accelerationPercentPoints": 5.45,
             "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": 389854000,
-            "priorPeriodRevenueNt": 526113000,
-            "currentGrowthPercent": -25.9,
-            "previousGrowthPercent": -27.64,
-            "accelerationPercentPoints": 1.74,
-            "direction": "accelerating"
+            "currentPeriodRevenueNt": 412027000,
+            "priorPeriodRevenueNt": 602705000,
+            "currentGrowthPercent": -31.64,
+            "previousGrowthPercent": -25.9,
+            "accelerationPercentPoints": -5.74,
+            "direction": "decelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": 1188909000,
-            "priorPeriodRevenueNt": 1356853000,
-            "currentGrowthPercent": -12.38,
-            "previousGrowthPercent": 7.84,
-            "accelerationPercentPoints": -20.22,
+            "currentPeriodRevenueNt": 1190799000,
+            "priorPeriodRevenueNt": 1318714000,
+            "currentGrowthPercent": -9.7,
+            "previousGrowthPercent": -2.83,
+            "accelerationPercentPoints": -6.87,
             "direction": "decelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": 2545762000,
-            "priorPeriodRevenueNt": 2940923000,
-            "currentGrowthPercent": -13.44,
-            "previousGrowthPercent": -2.64,
-            "accelerationPercentPoints": -10.8,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 2509513000,
+            "priorPeriodRevenueNt": 2786494000,
+            "currentGrowthPercent": -9.94,
+            "previousGrowthPercent": -11.64,
+            "accelerationPercentPoints": 1.7,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 5486685000,
-            "priorPeriodRevenueNt": 5929015000,
-            "currentGrowthPercent": -7.46,
-            "previousGrowthPercent": 4.56,
-            "accelerationPercentPoints": -12.02,
+            "currentPeriodRevenueNt": 5296007000,
+            "priorPeriodRevenueNt": 6065551000,
+            "currentGrowthPercent": -12.69,
+            "previousGrowthPercent": 7.42,
+            "accelerationPercentPoints": -20.11,
             "direction": "decelerating"
           }
         }
@@ -28485,54 +28485,54 @@
         "name": "Chia Chang",
         "classification": "Precision Mechanics",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 412027000,
+        "momPercent": 5.687513787212649,
+        "yoyPercent": -31.637036361072166,
         "previousYoyPercent": -25.899188957505327,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": -14.17167790499165,
+        "accelerationPercentPoints": -5.74,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 412027000,
             "priorPeriodRevenueNt": 389854000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 5.69,
             "previousGrowthPercent": 0.24,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 5.45,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 412027000,
             "priorPeriodRevenueNt": 602705000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -31.64,
             "previousGrowthPercent": -25.9,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -5.74,
+            "direction": "decelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 1190799000,
             "priorPeriodRevenueNt": 1318714000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -9.7,
             "previousGrowthPercent": -2.83,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -6.87,
+            "direction": "decelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 2509513000,
             "priorPeriodRevenueNt": 2786494000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -9.94,
             "previousGrowthPercent": -11.64,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 1.7,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 5296007000,
             "priorPeriodRevenueNt": 6065551000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -12.69,
             "previousGrowthPercent": 7.42,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -20.11,
+            "direction": "decelerating"
           }
         }
       },
