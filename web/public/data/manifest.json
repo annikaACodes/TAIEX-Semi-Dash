@@ -1,5 +1,5 @@
 {
-  "generatedDateTaipei": "2026-12-09",
+  "generatedDateTaipei": "2026-12-10",
   "latestRevenueMonth": "2026-11",
   "targetReportingMonth": "2026-11",
   "exchangeRateHistory": {
@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19996,
+  "revenueObservationCount": 19998,
   "companies": [
     {
       "id": 1,
@@ -923,13 +923,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 410443000,
-      "latestMomPercent": -2.3033895077596878,
-      "latestYoyPercent": 59.7408763811429,
-      "latestYtdRevenueNt": 3823454000,
-      "latestYtdYoyPercent": 33.33503048242509,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 444578000,
+      "latestMomPercent": 8.31662374556272,
+      "latestYoyPercent": 43.53356707927345,
+      "latestYtdRevenueNt": 4268032000,
+      "latestYtdYoyPercent": 34.32923382553445,
+      "latestPublicationTimestamp": "2026-12-10T05:37:57.886Z",
       "restatementFlag": false
     },
     {
@@ -2095,13 +2095,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 3693000,
-      "latestMomPercent": 811.8518518518518,
-      "latestYoyPercent": 572.6775956284152,
-      "latestYtdRevenueNt": 8310000,
-      "latestYtdYoyPercent": 52.505046797577535,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 3442000,
+      "latestMomPercent": -6.796642296236122,
+      "latestYoyPercent": 529.2504570383912,
+      "latestYtdRevenueNt": 11759000,
+      "latestYtdYoyPercent": 96.14678899082568,
+      "latestPublicationTimestamp": "2026-12-10T05:37:57.886Z",
       "restatementFlag": false
     },
     {

@@ -3231,54 +3231,54 @@
         "ticker": "2440",
         "name": "SPACE SHUTTLE",
         "classification": "Interconnect",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 410443000,
-        "momPercent": -2.3033895077596878,
-        "yoyPercent": 59.7408763811429,
-        "previousYoyPercent": 48.63191560118589,
-        "ytdYoyPercent": 33.33503048242509,
-        "accelerationPercentPoints": 11.11,
-        "direction": "accelerating",
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 444578000,
+        "momPercent": 8.31662374556272,
+        "yoyPercent": 43.53356707927345,
+        "previousYoyPercent": 59.7408763811429,
+        "ytdYoyPercent": 34.32923382553445,
+        "accelerationPercentPoints": -16.21,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 410443000,
-            "priorPeriodRevenueNt": 420120000,
-            "currentGrowthPercent": -2.3,
-            "previousGrowthPercent": 7.04,
-            "accelerationPercentPoints": -9.34,
-            "direction": "decelerating"
-          },
-          "yoy": {
-            "currentPeriodRevenueNt": 410443000,
-            "priorPeriodRevenueNt": 256943000,
-            "currentGrowthPercent": 59.74,
-            "previousGrowthPercent": 48.63,
-            "accelerationPercentPoints": 11.11,
+            "currentPeriodRevenueNt": 444578000,
+            "priorPeriodRevenueNt": 410443000,
+            "currentGrowthPercent": 8.32,
+            "previousGrowthPercent": -2.3,
+            "accelerationPercentPoints": 10.62,
             "direction": "accelerating"
           },
-          "3m": {
-            "currentPeriodRevenueNt": 1223070000,
-            "priorPeriodRevenueNt": 1196653000,
-            "currentGrowthPercent": 2.21,
-            "previousGrowthPercent": 19.1,
-            "accelerationPercentPoints": -16.89,
+          "yoy": {
+            "currentPeriodRevenueNt": 444578000,
+            "priorPeriodRevenueNt": 309738000,
+            "currentGrowthPercent": 43.53,
+            "previousGrowthPercent": 59.74,
+            "accelerationPercentPoints": -16.21,
             "direction": "decelerating"
           },
+          "3m": {
+            "currentPeriodRevenueNt": 1275141000,
+            "priorPeriodRevenueNt": 1193526000,
+            "currentGrowthPercent": 6.84,
+            "previousGrowthPercent": -3.58,
+            "accelerationPercentPoints": 10.42,
+            "direction": "accelerating"
+          },
           "6m": {
-            "currentPeriodRevenueNt": 2419723000,
-            "priorPeriodRevenueNt": 2042328000,
-            "currentGrowthPercent": 18.48,
-            "previousGrowthPercent": 26.7,
-            "accelerationPercentPoints": -8.22,
+            "currentPeriodRevenueNt": 2468667000,
+            "priorPeriodRevenueNt": 2128224000,
+            "currentGrowthPercent": 16,
+            "previousGrowthPercent": 29.08,
+            "accelerationPercentPoints": -13.09,
             "direction": "decelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 4462051000,
-            "priorPeriodRevenueNt": 3652808000,
-            "currentGrowthPercent": 22.15,
-            "previousGrowthPercent": -3.2,
-            "accelerationPercentPoints": 25.36,
+            "currentPeriodRevenueNt": 4596891000,
+            "priorPeriodRevenueNt": 3571225000,
+            "currentGrowthPercent": 28.72,
+            "previousGrowthPercent": -7.98,
+            "accelerationPercentPoints": 36.71,
             "direction": "accelerating"
           }
         }
@@ -7392,54 +7392,54 @@
         "ticker": "3308",
         "name": "BESTEC",
         "classification": "Power & Thermal Components",
-        "analysisMonth": "2026-10",
-        "latestMonth": "2026-10",
-        "latestRevenueNt": 3693000,
-        "momPercent": 811.8518518518518,
-        "yoyPercent": 572.6775956284152,
-        "previousYoyPercent": -18.837675350701403,
-        "ytdYoyPercent": 52.505046797577535,
-        "accelerationPercentPoints": 591.52,
-        "direction": "accelerating",
+        "analysisMonth": "2026-11",
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 3442000,
+        "momPercent": -6.796642296236122,
+        "yoyPercent": 529.2504570383912,
+        "previousYoyPercent": 572.6775956284152,
+        "ytdYoyPercent": 96.14678899082568,
+        "accelerationPercentPoints": -43.43,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": 3693000,
-            "priorPeriodRevenueNt": 405000,
-            "currentGrowthPercent": 811.85,
-            "previousGrowthPercent": -29.69,
-            "accelerationPercentPoints": 841.54,
-            "direction": "accelerating"
+            "currentPeriodRevenueNt": 3442000,
+            "priorPeriodRevenueNt": 3693000,
+            "currentGrowthPercent": -6.8,
+            "previousGrowthPercent": 811.85,
+            "accelerationPercentPoints": -818.65,
+            "direction": "decelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": 3693000,
-            "priorPeriodRevenueNt": 549000,
-            "currentGrowthPercent": 572.68,
-            "previousGrowthPercent": -18.84,
-            "accelerationPercentPoints": 591.52,
-            "direction": "accelerating"
+            "currentPeriodRevenueNt": 3442000,
+            "priorPeriodRevenueNt": 547000,
+            "currentGrowthPercent": 529.25,
+            "previousGrowthPercent": 572.68,
+            "accelerationPercentPoints": -43.43,
+            "direction": "decelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": 4674000,
-            "priorPeriodRevenueNt": 1564000,
-            "currentGrowthPercent": 198.85,
-            "previousGrowthPercent": -0.19,
-            "accelerationPercentPoints": 199.04,
+            "currentPeriodRevenueNt": 7540000,
+            "priorPeriodRevenueNt": 1623000,
+            "currentGrowthPercent": 364.57,
+            "previousGrowthPercent": 3.97,
+            "accelerationPercentPoints": 360.6,
             "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": 6238000,
-            "priorPeriodRevenueNt": 4656000,
-            "currentGrowthPercent": 33.98,
-            "previousGrowthPercent": 42.87,
-            "accelerationPercentPoints": -8.89,
-            "direction": "decelerating"
+            "currentPeriodRevenueNt": 9163000,
+            "priorPeriodRevenueNt": 4626000,
+            "currentGrowthPercent": 98.08,
+            "previousGrowthPercent": 42.29,
+            "accelerationPercentPoints": 55.78,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": 10894000,
-            "priorPeriodRevenueNt": 6487000,
-            "currentGrowthPercent": 67.94,
-            "previousGrowthPercent": -94.45,
-            "accelerationPercentPoints": 162.39,
+            "currentPeriodRevenueNt": 13789000,
+            "priorPeriodRevenueNt": 6494000,
+            "currentGrowthPercent": 112.33,
+            "previousGrowthPercent": -93.11,
+            "accelerationPercentPoints": 205.45,
             "direction": "accelerating"
           }
         }
@@ -21189,54 +21189,54 @@
         "name": "SPACE SHUTTLE",
         "classification": "Interconnect",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 444578000,
+        "momPercent": 8.31662374556272,
+        "yoyPercent": 43.53356707927345,
         "previousYoyPercent": 59.7408763811429,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": 34.32923382553445,
+        "accelerationPercentPoints": -16.21,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 444578000,
             "priorPeriodRevenueNt": 410443000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 8.32,
             "previousGrowthPercent": -2.3,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 10.62,
+            "direction": "accelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 444578000,
             "priorPeriodRevenueNt": 309738000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 43.53,
             "previousGrowthPercent": 59.74,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -16.21,
+            "direction": "decelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 1275141000,
             "priorPeriodRevenueNt": 1193526000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 6.84,
             "previousGrowthPercent": -3.58,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 10.42,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 2468667000,
             "priorPeriodRevenueNt": 2128224000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 16,
             "previousGrowthPercent": 29.08,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -13.09,
+            "direction": "decelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 4596891000,
             "priorPeriodRevenueNt": 3571225000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 28.72,
             "previousGrowthPercent": -7.98,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 36.71,
+            "direction": "accelerating"
           }
         }
       },
@@ -25350,54 +25350,54 @@
         "name": "BESTEC",
         "classification": "Power & Thermal Components",
         "analysisMonth": "2026-11",
-        "latestMonth": null,
-        "latestRevenueNt": null,
-        "momPercent": null,
-        "yoyPercent": null,
+        "latestMonth": "2026-11",
+        "latestRevenueNt": 3442000,
+        "momPercent": -6.796642296236122,
+        "yoyPercent": 529.2504570383912,
         "previousYoyPercent": 572.6775956284152,
-        "ytdYoyPercent": null,
-        "accelerationPercentPoints": null,
-        "direction": "unavailable",
+        "ytdYoyPercent": 96.14678899082568,
+        "accelerationPercentPoints": -43.43,
+        "direction": "decelerating",
         "periods": {
           "mom": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 3442000,
             "priorPeriodRevenueNt": 3693000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": -6.8,
             "previousGrowthPercent": 811.85,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -818.65,
+            "direction": "decelerating"
           },
           "yoy": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 3442000,
             "priorPeriodRevenueNt": 547000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 529.25,
             "previousGrowthPercent": 572.68,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": -43.43,
+            "direction": "decelerating"
           },
           "3m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 7540000,
             "priorPeriodRevenueNt": 1623000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 364.57,
             "previousGrowthPercent": 3.97,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 360.6,
+            "direction": "accelerating"
           },
           "6m": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 9163000,
             "priorPeriodRevenueNt": 4626000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 98.08,
             "previousGrowthPercent": 42.29,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 55.78,
+            "direction": "accelerating"
           },
           "ltm": {
-            "currentPeriodRevenueNt": null,
+            "currentPeriodRevenueNt": 13789000,
             "priorPeriodRevenueNt": 6494000,
-            "currentGrowthPercent": null,
+            "currentGrowthPercent": 112.33,
             "previousGrowthPercent": -93.11,
-            "accelerationPercentPoints": null,
-            "direction": "unavailable"
+            "accelerationPercentPoints": 205.45,
+            "direction": "accelerating"
           }
         }
       },
