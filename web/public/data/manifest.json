@@ -1,7 +1,7 @@
 {
-  "generatedDateTaipei": "2026-12-10",
+  "generatedDateTaipei": "2026-12-11",
   "latestRevenueMonth": "2026-11",
-  "targetReportingMonth": "2026-11",
+  "targetReportingMonth": "2026-12",
   "exchangeRateHistory": {
     "baseCurrency": "USD",
     "quoteCurrency": "TWD",
@@ -17,7 +17,7 @@
   },
   "companyCount": 315,
   "classificationCount": 27,
-  "revenueObservationCount": 19998,
+  "revenueObservationCount": 20081,
   "companies": [
     {
       "id": 1,
@@ -26,13 +26,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 9806000,
-      "latestMomPercent": 15.786987837997403,
-      "latestYoyPercent": -30.335322534811027,
-      "latestYtdRevenueNt": 80113000,
-      "latestYtdYoyPercent": -50.771187690492575,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 3593000,
+      "latestMomPercent": -63.35916785641444,
+      "latestYoyPercent": -60.16188047455372,
+      "latestYtdRevenueNt": 83706000,
+      "latestYtdYoyPercent": -51.26430089371488,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -74,13 +74,13 @@
       "classifications": [
         "Discrete & Power Semiconductors"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 113264000,
-      "latestMomPercent": -4.7345091805236645,
-      "latestYoyPercent": 52.37377746088548,
-      "latestYtdRevenueNt": 990212000,
-      "latestYtdYoyPercent": 39.70456693802114,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 132916000,
+      "latestMomPercent": 17.35061449357254,
+      "latestYoyPercent": 122.50196695515342,
+      "latestYtdRevenueNt": 1123128000,
+      "latestYtdYoyPercent": 46.140343800543114,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -234,13 +234,13 @@
       "classifications": [
         "Foundry"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 586890319000,
-      "latestMomPercent": 14.658949962741477,
-      "latestYoyPercent": 59.709757600700904,
-      "latestYtdRevenueNt": 4485617293000,
-      "latestYtdYoyPercent": 43.29045540365918,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 561906541000,
+      "latestMomPercent": -4.256975654764549,
+      "latestYoyPercent": 63.52851303685409,
+      "latestYtdRevenueNt": 5047523834000,
+      "latestYtdYoyPercent": 45.292175159916724,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -379,13 +379,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1852159000,
-      "latestMomPercent": -0.9828691546416444,
-      "latestYoyPercent": 33.01650067364345,
-      "latestYtdRevenueNt": 14961069000,
-      "latestYtdYoyPercent": 13.467449455228307,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1941764000,
+      "latestMomPercent": 4.83786759128131,
+      "latestYoyPercent": 56.24823475167432,
+      "latestYtdRevenueNt": 16902833000,
+      "latestYtdYoyPercent": 17.152313304546418,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -571,13 +571,13 @@
       "classifications": [
         "Logic IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 977956000,
-      "latestMomPercent": 4.040639378706881,
-      "latestYoyPercent": -22.588172713715334,
-      "latestYtdRevenueNt": 9584702000,
-      "latestYtdYoyPercent": 23.494531025728378,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1160993000,
+      "latestMomPercent": 18.716281714105747,
+      "latestYoyPercent": 47.17109091070426,
+      "latestYtdRevenueNt": 10745695000,
+      "latestYtdYoyPercent": 25.67904105082169,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -603,13 +603,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 7625451000,
-      "latestMomPercent": 14.899357882420835,
-      "latestYoyPercent": -24.86955416535504,
-      "latestYtdRevenueNt": 57222726000,
-      "latestYtdYoyPercent": -27.90257619970534,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 6833416000,
+      "latestMomPercent": -10.386729912761881,
+      "latestYoyPercent": -6.140481001781203,
+      "latestYtdRevenueNt": 64056142000,
+      "latestYtdYoyPercent": -26.074070764000904,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -635,13 +635,13 @@
       "classifications": [
         "Logic IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 597139000,
-      "latestMomPercent": -6.360514348439705,
-      "latestYoyPercent": 25.345617283173173,
-      "latestYtdRevenueNt": 6551036000,
-      "latestYtdYoyPercent": 24.010035841751115,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 571448000,
+      "latestMomPercent": -4.3023483644511575,
+      "latestYoyPercent": 17.78134577690204,
+      "latestYtdRevenueNt": 7122484000,
+      "latestYtdYoyPercent": 23.486093501504808,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -667,13 +667,13 @@
       "classifications": [
         "Fab Equipment & Automation"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 9776280000,
-      "latestMomPercent": 19.681613912246362,
-      "latestYoyPercent": 55.99925704609442,
-      "latestYtdRevenueNt": 83682996000,
-      "latestYtdYoyPercent": 61.535849801128656,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 9095643000,
+      "latestMomPercent": -6.962126698498816,
+      "latestYoyPercent": 30.044969931639354,
+      "latestYtdRevenueNt": 92858377000,
+      "latestYtdYoyPercent": 57.925560317725385,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -683,13 +683,13 @@
       "classifications": [
         "Solar & PV"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 909515000,
-      "latestMomPercent": 4.9533227939394635,
-      "latestYoyPercent": 51.38776767063092,
-      "latestYtdRevenueNt": 9287470000,
-      "latestYtdYoyPercent": 100.55791451054965,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1000998000,
+      "latestMomPercent": 10.058437738794852,
+      "latestYoyPercent": 24.173580374332612,
+      "latestYtdRevenueNt": 10288468000,
+      "latestYtdYoyPercent": 89.23251936519497,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -763,13 +763,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 185151000,
-      "latestMomPercent": -0.9506333989557477,
-      "latestYoyPercent": 9.194975230007078,
-      "latestYtdRevenueNt": 1958007000,
-      "latestYtdYoyPercent": 7.754261726351381,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 180044000,
+      "latestMomPercent": -2.7582891801826617,
+      "latestYoyPercent": 6.553195518757657,
+      "latestYtdRevenueNt": 2138051000,
+      "latestYtdYoyPercent": 7.6520775902219205,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -795,13 +795,13 @@
       "classifications": [
         "Test & Inspection Equipment"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 285295000,
-      "latestMomPercent": -9.12493390498882,
-      "latestYoyPercent": 7.859149285274114,
-      "latestYtdRevenueNt": 2888144000,
-      "latestYtdYoyPercent": 22.865394653494747,
-      "latestPublicationTimestamp": "2026-11-06T09:46:27.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 312515000,
+      "latestMomPercent": 9.541001419583239,
+      "latestYoyPercent": 12.994258359365961,
+      "latestYtdRevenueNt": 3200659000,
+      "latestYtdYoyPercent": 21.82623315099955,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -843,13 +843,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 53285000,
-      "latestMomPercent": 76.59243056936435,
-      "latestYoyPercent": 11.195742904841403,
-      "latestYtdRevenueNt": 346953000,
-      "latestYtdYoyPercent": -6.012239026729189,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 23846000,
+      "latestMomPercent": -55.248193675518436,
+      "latestYoyPercent": -57.725854488725005,
+      "latestYtdRevenueNt": 370798000,
+      "latestYtdYoyPercent": -12.867196954565214,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -907,13 +907,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 48065000,
-      "latestMomPercent": -20.24127574133382,
-      "latestYoyPercent": 37.395306291627364,
-      "latestYtdRevenueNt": 605236000,
-      "latestYtdYoyPercent": 69.98910247048117,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 94194000,
+      "latestMomPercent": 95.97212108602933,
+      "latestYoyPercent": 183.76815087063926,
+      "latestYtdRevenueNt": 699430000,
+      "latestYtdYoyPercent": 79.69211639151368,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -987,13 +987,13 @@
       "classifications": [
         "Logic IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 55025656000,
-      "latestMomPercent": -0.6748093759768252,
-      "latestYoyPercent": 5.765176122338701,
-      "latestYtdRevenueNt": 524416565000,
-      "latestYtdYoyPercent": 5.346008894349352,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 71505078000,
+      "latestMomPercent": 29.94861524231533,
+      "latestYoyPercent": 52.47689765880354,
+      "latestYtdRevenueNt": 595921643000,
+      "latestYtdYoyPercent": 9.403722660690098,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1067,13 +1067,13 @@
       "classifications": [
         "Display & Optical Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 321287000,
-      "latestMomPercent": 2.1755722763208944,
-      "latestYoyPercent": -22.541316585701026,
-      "latestYtdRevenueNt": 4213261000,
-      "latestYtdYoyPercent": -2.9215284499719703,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 355089000,
+      "latestMomPercent": 10.520811610802802,
+      "latestYoyPercent": -9.802173349793486,
+      "latestYtdRevenueNt": 4568350000,
+      "latestYtdYoyPercent": -3.4937528188629066,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1115,13 +1115,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 57583000,
-      "latestMomPercent": -50.38386310175173,
-      "latestYoyPercent": 54.171352074966535,
-      "latestYtdRevenueNt": 988035000,
-      "latestYtdYoyPercent": 13.697666978902236,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 55698000,
+      "latestMomPercent": -3.2735355921018354,
+      "latestYoyPercent": 18.554309188821012,
+      "latestYtdRevenueNt": 1043733000,
+      "latestYtdYoyPercent": 13.946765387567236,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1211,13 +1211,13 @@
       "classifications": [
         "Passive Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 569018000,
-      "latestMomPercent": -3.6429924931968007,
-      "latestYoyPercent": 22.009207222545044,
-      "latestYtdRevenueNt": 5582380000,
-      "latestYtdYoyPercent": 23.399120349278412,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 511453000,
+      "latestMomPercent": -10.116551673233536,
+      "latestYoyPercent": 13.79682452096368,
+      "latestYtdRevenueNt": 6093833000,
+      "latestYtdYoyPercent": 22.53134497620788,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1227,13 +1227,13 @@
       "classifications": [
         "Discrete & Power Semiconductors"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 1367624000,
-      "latestMomPercent": -10.326911551993874,
-      "latestYoyPercent": 33.23072007232287,
-      "latestYtdRevenueNt": 13094010000,
-      "latestYtdYoyPercent": 21.6014943580813,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1406361000,
+      "latestMomPercent": 2.832430551087141,
+      "latestYoyPercent": 17.870181637757053,
+      "latestYtdRevenueNt": 14500371000,
+      "latestYtdYoyPercent": 21.229288714962287,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1291,13 +1291,13 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 385867000,
-      "latestMomPercent": -6.490941519730911,
-      "latestYoyPercent": 68.0349249896575,
-      "latestYtdRevenueNt": 3113394000,
-      "latestYtdYoyPercent": 30.961077135272443,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 371773000,
+      "latestMomPercent": -3.6525538592312894,
+      "latestYoyPercent": 42.759552874406246,
+      "latestYtdRevenueNt": 3485167000,
+      "latestYtdYoyPercent": 32.125908251009754,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1323,13 +1323,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 16563000,
-      "latestMomPercent": 5.921852017650444,
-      "latestYoyPercent": 15.744234800838575,
-      "latestYtdRevenueNt": 145250000,
-      "latestYtdYoyPercent": -0.14711543749656272,
-      "latestPublicationTimestamp": "2026-11-09T09:38:08.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 14729000,
+      "latestMomPercent": -11.072873271750288,
+      "latestYoyPercent": -3.054038043835977,
+      "latestYtdRevenueNt": 159979000,
+      "latestYtdYoyPercent": -0.4220170923146828,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1355,13 +1355,13 @@
       "classifications": [
         "Fab Equipment & Automation"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 487275000,
-      "latestMomPercent": 12.752595664135987,
-      "latestYoyPercent": 49.06481730745699,
-      "latestYtdRevenueNt": 3735146000,
-      "latestYtdYoyPercent": 20.431744631485206,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 480563000,
+      "latestMomPercent": -1.3774562618644504,
+      "latestYoyPercent": 53.001200289088196,
+      "latestYtdRevenueNt": 4215709000,
+      "latestYtdYoyPercent": 23.426799869069555,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1371,13 +1371,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 573855000,
-      "latestMomPercent": 4.918904984175914,
-      "latestYoyPercent": 52.466111556875724,
-      "latestYtdRevenueNt": 5203753000,
-      "latestYtdYoyPercent": 44.45331513053742,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 600300000,
+      "latestMomPercent": 4.608306976501033,
+      "latestYoyPercent": 72.06094792598198,
+      "latestYtdRevenueNt": 5804053000,
+      "latestYtdYoyPercent": 46.8910083226511,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1437,13 +1437,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 37156000,
-      "latestMomPercent": -24.562472083485606,
-      "latestYoyPercent": -28.261960844885508,
-      "latestYtdRevenueNt": 436148000,
-      "latestYtdYoyPercent": -32.19070954822621,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 36613000,
+      "latestMomPercent": -1.4614059640434922,
+      "latestYoyPercent": -37.665145736856445,
+      "latestYtdRevenueNt": 472762000,
+      "latestYtdYoyPercent": -32.64865357711694,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1550,13 +1550,13 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 91676000,
-      "latestMomPercent": -12.223892458087187,
-      "latestYoyPercent": -34.948342415985465,
-      "latestYtdRevenueNt": 846619000,
-      "latestYtdYoyPercent": -46.68501728951099,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 80855000,
+      "latestMomPercent": -11.80352545922597,
+      "latestYoyPercent": 14.13588176338561,
+      "latestYtdRevenueNt": 927474000,
+      "latestYtdYoyPercent": -44.087586312498566,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1726,13 +1726,13 @@
       "classifications": [
         "Display & Optical Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 219156000,
-      "latestMomPercent": -5.756379492736796,
-      "latestYoyPercent": -9.261191434391613,
-      "latestYtdRevenueNt": 2401366000,
-      "latestYtdYoyPercent": -6.688784387966281,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 241069000,
+      "latestMomPercent": 9.99881363047327,
+      "latestYoyPercent": 13.768139880601241,
+      "latestYtdRevenueNt": 2642435000,
+      "latestYtdYoyPercent": -5.1325538154884205,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1742,13 +1742,13 @@
       "classifications": [
         "Logic IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 100707000,
-      "latestMomPercent": -55.041919268577956,
-      "latestYoyPercent": -5.114241296462053,
-      "latestYtdRevenueNt": 1505866000,
-      "latestYtdYoyPercent": 51.19607136366694,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 106135000,
+      "latestMomPercent": 5.389893453285273,
+      "latestYoyPercent": 31.05351542241869,
+      "latestYtdRevenueNt": 1612001000,
+      "latestYtdYoyPercent": 49.681370159384564,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1822,13 +1822,13 @@
       "classifications": [
         "Display & Optical Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 38718000,
-      "latestMomPercent": 19.981406879454603,
-      "latestYoyPercent": -76.90890114805427,
-      "latestYtdRevenueNt": 483312000,
-      "latestYtdYoyPercent": -59.21758435371222,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 39778000,
+      "latestMomPercent": 2.737744718218916,
+      "latestYoyPercent": -74.07518444172163,
+      "latestYtdRevenueNt": 523089000,
+      "latestYtdYoyPercent": -60.92078279611665,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1855,13 +1855,13 @@
         "Test & Inspection Equipment",
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 36902000,
-      "latestMomPercent": 43.20863085998137,
-      "latestYoyPercent": 191.80768622489325,
-      "latestYtdRevenueNt": 398435000,
-      "latestYtdYoyPercent": 3.8670389284699467,
-      "latestPublicationTimestamp": "2026-11-09T20:38:30.634Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 18029000,
+      "latestMomPercent": -51.143569454230125,
+      "latestYoyPercent": 6.648920437740314,
+      "latestYtdRevenueNt": 416464000,
+      "latestYtdYoyPercent": 3.984459658531957,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1887,13 +1887,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 878045000,
-      "latestMomPercent": -2.248067884012923,
-      "latestYoyPercent": 13.140797666171862,
-      "latestYtdRevenueNt": 7797275000,
-      "latestYtdYoyPercent": 6.994096115648896,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1000922000,
+      "latestMomPercent": 13.994385253603175,
+      "latestYoyPercent": 35.97728554058919,
+      "latestYtdRevenueNt": 8798197000,
+      "latestYtdYoyPercent": 9.653026607524986,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -1951,13 +1951,13 @@
       "classifications": [
         "Memory"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2135828000,
-      "latestMomPercent": 15.844534528898922,
-      "latestYoyPercent": 237.29689096505317,
-      "latestYtdRevenueNt": 19036421000,
-      "latestYtdYoyPercent": 229.5654302580979,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2529826000,
+      "latestMomPercent": 18.447084690340233,
+      "latestYoyPercent": 236.48059650275522,
+      "latestYtdRevenueNt": 21566247000,
+      "latestYtdYoyPercent": 230.36186203942728,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2015,13 +2015,13 @@
       "classifications": [
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 13999346000,
-      "latestMomPercent": 145.4873546186658,
-      "latestYoyPercent": 169.43498384084424,
-      "latestYtdRevenueNt": 66007117000,
-      "latestYtdYoyPercent": 62.374885498074185,
-      "latestPublicationTimestamp": "2026-11-09T09:38:08.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 5099719000,
+      "latestMomPercent": -63.571733993859425,
+      "latestYoyPercent": 46.84848662856459,
+      "latestYtdRevenueNt": 71106836000,
+      "latestYtdYoyPercent": 61.15287701960838,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2031,13 +2031,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 125794000,
-      "latestMomPercent": -11.012860599029443,
-      "latestYoyPercent": 34.68885177095379,
-      "latestYtdRevenueNt": 1308918000,
-      "latestYtdYoyPercent": 58.201490498855414,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 170784000,
+      "latestMomPercent": 35.76482185159865,
+      "latestYoyPercent": 71.31163985074028,
+      "latestYtdRevenueNt": 1479702000,
+      "latestYtdYoyPercent": 59.61128981108141,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2063,13 +2063,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 203967000,
-      "latestMomPercent": -0.7677150988834561,
-      "latestYoyPercent": 61.238735177865614,
-      "latestYtdRevenueNt": 1604564000,
-      "latestYtdYoyPercent": 21.280770602925436,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 207862000,
+      "latestMomPercent": 1.9096226350340986,
+      "latestYoyPercent": 69.10623342390862,
+      "latestYtdRevenueNt": 1812426000,
+      "latestYtdYoyPercent": 25.346385104714322,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2159,13 +2159,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 121950000,
-      "latestMomPercent": -3.904495488751428,
-      "latestYoyPercent": 23.587534836584748,
-      "latestYtdRevenueNt": 1001502000,
-      "latestYtdYoyPercent": 18.96993505668137,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 111279000,
+      "latestMomPercent": -8.75030750307503,
+      "latestYoyPercent": 36.07615833302762,
+      "latestYtdRevenueNt": 1112781000,
+      "latestYtdYoyPercent": 20.484697164425224,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2223,13 +2223,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 30396000,
-      "latestMomPercent": 2.123370514715764,
-      "latestYoyPercent": 87.20206934778592,
-      "latestYtdRevenueNt": 259148000,
-      "latestYtdYoyPercent": 120.85975318742756,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 30530000,
+      "latestMomPercent": 0.4408474799315699,
+      "latestYoyPercent": 63.58570433478005,
+      "latestYtdRevenueNt": 289678000,
+      "latestYtdYoyPercent": 113.00009558893815,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2239,13 +2239,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 73617000,
-      "latestMomPercent": 3.2366180986972193,
-      "latestYoyPercent": -37.36002858990504,
-      "latestYtdRevenueNt": 1034191000,
-      "latestYtdYoyPercent": -22.942444016922707,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 71215000,
+      "latestMomPercent": -3.262833312957605,
+      "latestYoyPercent": -53.41222802266096,
+      "latestYtdRevenueNt": 1105406000,
+      "latestYtdYoyPercent": -26.058018788412298,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2287,13 +2287,13 @@
       "classifications": [
         "Display & Optical Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 18464895000,
-      "latestMomPercent": -7.650558328444095,
-      "latestYoyPercent": 1.4143942033146906,
-      "latestYtdRevenueNt": 206386936000,
-      "latestYtdYoyPercent": 9.669823093822341,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 17540507000,
+      "latestMomPercent": -5.006191478478486,
+      "latestYoyPercent": 2.430762397457595,
+      "latestYtdRevenueNt": 223927443000,
+      "latestYtdYoyPercent": 9.066046594133566,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2351,13 +2351,13 @@
       "classifications": [
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 894112000,
-      "latestMomPercent": -32.20291688087558,
-      "latestYoyPercent": -4.379388746414676,
-      "latestYtdRevenueNt": 11327826000,
-      "latestYtdYoyPercent": 61.1177430653093,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 1014816000,
+      "latestMomPercent": 13.499874736050964,
+      "latestYoyPercent": 10.702208336787724,
+      "latestYtdRevenueNt": 12342642000,
+      "latestYtdYoyPercent": 55.30252785693282,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2431,13 +2431,13 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 272095000,
-      "latestMomPercent": -0.22661185935397285,
-      "latestYoyPercent": 6.38351943949204,
-      "latestYtdRevenueNt": 2774034000,
-      "latestYtdYoyPercent": 2.3845263223552435,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 306639000,
+      "latestMomPercent": 12.695565886914498,
+      "latestYoyPercent": 20.84343189529811,
+      "latestYtdRevenueNt": 3080673000,
+      "latestYtdYoyPercent": 3.9652386493411123,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2576,14 +2576,14 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 54083000,
-      "latestMomPercent": -16.095752272797792,
-      "latestYoyPercent": -22.184973094299444,
-      "latestYtdRevenueNt": 561254000,
-      "latestYtdYoyPercent": -41.82220370220644,
-      "latestPublicationTimestamp": "2026-11-27T08:43:29.705Z",
-      "restatementFlag": true
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 44345000,
+      "latestMomPercent": -18.00565797015698,
+      "latestYoyPercent": -23.711464354527937,
+      "latestYtdRevenueNt": 605599000,
+      "latestYtdYoyPercent": -40.792980397907805,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
+      "restatementFlag": false
     },
     {
       "id": 161,
@@ -2608,13 +2608,13 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 260462000,
-      "latestMomPercent": -10.434139715616995,
-      "latestYoyPercent": 34.24423129455059,
-      "latestYtdRevenueNt": 2518359000,
-      "latestYtdYoyPercent": 6.525287689369505,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 275619000,
+      "latestMomPercent": 5.819274980611375,
+      "latestYoyPercent": 34.77108586908156,
+      "latestYtdRevenueNt": 2793978000,
+      "latestYtdYoyPercent": 8.77422474395615,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2688,13 +2688,13 @@
       "classifications": [
         "IP & Design Services"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 10260317000,
-      "latestMomPercent": 2.8221709418891296,
-      "latestYoyPercent": 515.8077034803464,
-      "latestYtdRevenueNt": 48060430000,
-      "latestYtdYoyPercent": 72.61924772874468,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 10544618000,
+      "latestMomPercent": 2.770879301292543,
+      "latestYoyPercent": 520.8892492473395,
+      "latestYtdRevenueNt": 58435296000,
+      "latestYtdYoyPercent": 97.81521840097732,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2752,13 +2752,13 @@
       "classifications": [
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 9697000,
-      "latestMomPercent": -15.985097903309653,
-      "latestYoyPercent": 39.988450988884075,
-      "latestYtdRevenueNt": 83475000,
-      "latestYtdYoyPercent": 21.407586247018443,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 5179000,
+      "latestMomPercent": -46.59172940084562,
+      "latestYoyPercent": -40.416474919466175,
+      "latestYtdRevenueNt": 88654000,
+      "latestYtdYoyPercent": 14.469063113314741,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2768,13 +2768,13 @@
       "classifications": [
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 149296159000,
-      "latestMomPercent": -32.0129001759668,
-      "latestYoyPercent": 79.04019204347462,
-      "latestYtdRevenueNt": 1432002983000,
-      "latestYtdYoyPercent": 73.12719508837236,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 147038841000,
+      "latestMomPercent": -1.5119732584680896,
+      "latestYoyPercent": 86.96874895215487,
+      "latestYtdRevenueNt": 1579041824000,
+      "latestYtdYoyPercent": 74.32897193192308,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2832,13 +2832,13 @@
       "classifications": [
         "Precision Mechanics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 310068000,
-      "latestMomPercent": 16.216955708561812,
-      "latestYoyPercent": 103.77090658167121,
-      "latestYtdRevenueNt": 2190760000,
-      "latestYtdYoyPercent": 10.600762729063572,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 290031000,
+      "latestMomPercent": -6.462130887418244,
+      "latestYoyPercent": 52.97639140892021,
+      "latestYtdRevenueNt": 2480792000,
+      "latestYtdYoyPercent": 14.302459252433335,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2945,13 +2945,13 @@
       "classifications": [
         "Solar & PV"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 21310000,
-      "latestMomPercent": 16.760725439701933,
-      "latestYoyPercent": 251.47616691406895,
-      "latestYtdRevenueNt": 171466000,
-      "latestYtdYoyPercent": 146.12933323763727,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 17557000,
+      "latestMomPercent": -17.611450023463163,
+      "latestYoyPercent": 58.22819033886085,
+      "latestYtdRevenueNt": 189023000,
+      "latestYtdYoyPercent": 134.05232723715656,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -2993,13 +2993,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 192767000,
-      "latestMomPercent": 1.83847807826211,
-      "latestYoyPercent": 15.816320399899064,
-      "latestYtdRevenueNt": 1881583000,
-      "latestYtdYoyPercent": 38.07827588459029,
-      "latestPublicationTimestamp": "2026-11-09T20:38:30.634Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 233906000,
+      "latestMomPercent": 21.341308418972126,
+      "latestYoyPercent": 36.97296917455261,
+      "latestYtdRevenueNt": 2115489000,
+      "latestYtdYoyPercent": 37.955187644159196,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3009,13 +3009,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 373489000,
-      "latestMomPercent": -5.111430661978415,
-      "latestYoyPercent": 68.40745433475969,
-      "latestYtdRevenueNt": 3185508000,
-      "latestYtdYoyPercent": 59.03652713624137,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 374456000,
+      "latestMomPercent": 0.25890990096093863,
+      "latestYoyPercent": 95.12367969902088,
+      "latestYtdRevenueNt": 3559964000,
+      "latestYtdYoyPercent": 62.19172440249286,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3105,13 +3105,13 @@
       "classifications": [
         "Memory"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2858570000,
-      "latestMomPercent": -29.95640913178458,
-      "latestYoyPercent": 159.3995435550978,
-      "latestYtdRevenueNt": 29630845000,
-      "latestYtdYoyPercent": 95.1773725066357,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2049347000,
+      "latestMomPercent": -28.30866482192145,
+      "latestYoyPercent": 26.7164419051859,
+      "latestYtdRevenueNt": 31680192000,
+      "latestYtdYoyPercent": 88.5864235503965,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3330,13 +3330,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 8383249000,
-      "latestMomPercent": 17.652848376044552,
-      "latestYoyPercent": 65.23995151949026,
-      "latestYtdRevenueNt": 61180394000,
-      "latestYtdYoyPercent": 30.38763880290682,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 8716603000,
+      "latestMomPercent": 3.976429663487271,
+      "latestYoyPercent": 73.61177944942024,
+      "latestYtdRevenueNt": 69896997000,
+      "latestYtdYoyPercent": 34.56565538253404,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3378,13 +3378,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 760222000,
-      "latestMomPercent": 58.647962803743,
-      "latestYoyPercent": 86.66931856129806,
-      "latestYtdRevenueNt": 4902264000,
-      "latestYtdYoyPercent": 37.74184656856671,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 932221000,
+      "latestMomPercent": 22.62483853400717,
+      "latestYoyPercent": 188.84313525002867,
+      "latestYtdRevenueNt": 5834485000,
+      "latestYtdYoyPercent": 50.304912763932705,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3410,13 +3410,13 @@
       "classifications": [
         "Display & Optical Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 748926000,
-      "latestMomPercent": -0.9827343893574347,
-      "latestYoyPercent": -15.59133604279232,
-      "latestYtdRevenueNt": 9396670000,
-      "latestYtdYoyPercent": -1.6229897673637543,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 661212000,
+      "latestMomPercent": -11.711971543249934,
+      "latestYoyPercent": -30.092911727515318,
+      "latestYtdRevenueNt": 10057882000,
+      "latestYtdYoyPercent": -4.188172901891177,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3442,13 +3442,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 114862000,
-      "latestMomPercent": 1.3831148770907806,
-      "latestYoyPercent": -0.7328666493820759,
-      "latestYtdRevenueNt": 1178609000,
-      "latestYtdYoyPercent": 4.962854511872129,
-      "latestPublicationTimestamp": "2026-11-09T20:38:30.634Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 120811000,
+      "latestMomPercent": 5.1792585885671505,
+      "latestYoyPercent": -13.445528664975855,
+      "latestYtdRevenueNt": 1299420000,
+      "latestYtdYoyPercent": 2.927617508673542,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3458,13 +3458,13 @@
       "classifications": [
         "Fab Equipment & Automation"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 11495871000,
-      "latestMomPercent": 7.470468661012874,
-      "latestYoyPercent": 62.592396259201436,
-      "latestYtdRevenueNt": 90096960000,
-      "latestYtdYoyPercent": 53.41253694476474,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 10425580000,
+      "latestMomPercent": -9.310221035013354,
+      "latestYoyPercent": 22.52111270950973,
+      "latestYtdRevenueNt": 100522540000,
+      "latestYtdYoyPercent": 49.5031021407286,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3474,13 +3474,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 281296000,
-      "latestMomPercent": 5.890501716557249,
-      "latestYoyPercent": 83.7983351410687,
-      "latestYtdRevenueNt": 2165503000,
-      "latestYtdYoyPercent": 41.555387922018156,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 275291000,
+      "latestMomPercent": -2.134761958932939,
+      "latestYoyPercent": 93.89147920158894,
+      "latestYtdRevenueNt": 2440794000,
+      "latestYtdYoyPercent": 46.00023687412294,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3538,13 +3538,13 @@
       "classifications": [
         "LED & Optoelectronics"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 195973000,
-      "latestMomPercent": -5.2986884960712874,
-      "latestYoyPercent": 14.287963702740374,
-      "latestYtdRevenueNt": 1909118000,
-      "latestYtdYoyPercent": 10.093363089574359,
-      "latestPublicationTimestamp": "2026-11-09T20:38:30.634Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 190768000,
+      "latestMomPercent": -2.65597811943482,
+      "latestYoyPercent": 10.642740317136262,
+      "latestYtdRevenueNt": 2099886000,
+      "latestYtdYoyPercent": 10.143046868935247,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3570,13 +3570,13 @@
       "classifications": [
         "Semiconductor Distribution"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2045766000,
-      "latestMomPercent": -19.955974663129094,
-      "latestYoyPercent": -11.481657602522759,
-      "latestYtdRevenueNt": 24830700000,
-      "latestYtdYoyPercent": -0.3025169190853064,
-      "latestPublicationTimestamp": "2026-11-09T09:38:08.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2017797000,
+      "latestMomPercent": -1.3671651596516903,
+      "latestYoyPercent": -15.071916238511143,
+      "latestYtdRevenueNt": 26848497000,
+      "latestYtdYoyPercent": -1.588732675623363,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3602,13 +3602,13 @@
       "classifications": [
         "Fab Equipment & Automation"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 554126000,
-      "latestMomPercent": -21.14622199833221,
-      "latestYoyPercent": 1.9371003465809167,
-      "latestYtdRevenueNt": 6661950000,
-      "latestYtdYoyPercent": 13.20422879252731,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 712816000,
+      "latestMomPercent": 28.63789102117569,
+      "latestYoyPercent": 1.0022061855377948,
+      "latestYtdRevenueNt": 7374766000,
+      "latestYtdYoyPercent": 11.89760384351257,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3746,13 +3746,13 @@
       "classifications": [
         "Passive Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 276807000,
-      "latestMomPercent": -0.5025071440125087,
-      "latestYoyPercent": 21.186529722346265,
-      "latestYtdRevenueNt": 2668300000,
-      "latestYtdYoyPercent": 11.21665594777573,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 295884000,
+      "latestMomPercent": 6.891805481797787,
+      "latestYoyPercent": 17.73150671849945,
+      "latestYtdRevenueNt": 2964184000,
+      "latestYtdYoyPercent": 11.834392751287298,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3874,13 +3874,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 292225000,
-      "latestMomPercent": -1.574272732478048,
-      "latestYoyPercent": -16.901504574007355,
-      "latestYtdRevenueNt": 2764137000,
-      "latestYtdYoyPercent": -19.02510946741142,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 301777000,
+      "latestMomPercent": 3.268714175720763,
+      "latestYoyPercent": -10.527595357042264,
+      "latestYtdRevenueNt": 3065914000,
+      "latestYtdYoyPercent": -18.26099521762754,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3906,13 +3906,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 3453419000,
-      "latestMomPercent": -9.908309630501924,
-      "latestYoyPercent": 32.30121788167508,
-      "latestYtdRevenueNt": 32354807000,
-      "latestYtdYoyPercent": 28.555913335116294,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 4351890000,
+      "latestMomPercent": 26.016854601193774,
+      "latestYoyPercent": 35.92312153839379,
+      "latestYtdRevenueNt": 36706697000,
+      "latestYtdYoyPercent": 29.387359349523802,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -3922,14 +3922,14 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 93922000,
-      "latestMomPercent": -15.282550850133045,
-      "latestYoyPercent": -21.077265661106676,
-      "latestYtdRevenueNt": 1280665000,
-      "latestYtdYoyPercent": -16.759721705851614,
-      "latestPublicationTimestamp": "2026-11-12T10:53:54.263Z",
-      "restatementFlag": true
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 78116000,
+      "latestMomPercent": -16.828857988543685,
+      "latestYoyPercent": -35.05325207645684,
+      "latestYtdRevenueNt": 1358781000,
+      "latestYtdYoyPercent": -18.086162649589188,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
+      "restatementFlag": false
     },
     {
       "id": 244,
@@ -3986,13 +3986,13 @@
       "classifications": [
         "Analog & Power IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2338946000,
-      "latestMomPercent": -6.856573732150914,
-      "latestYoyPercent": 47.1695168965706,
-      "latestYtdRevenueNt": 20476137000,
-      "latestYtdYoyPercent": 36.39558104188714,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2606610000,
+      "latestMomPercent": 11.44378707332277,
+      "latestYoyPercent": 48.9694026959095,
+      "latestYtdRevenueNt": 23067826000,
+      "latestYtdYoyPercent": 37.6177430150027,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4130,13 +4130,13 @@
       "classifications": [
         "Connectivity & Interface IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2353695000,
-      "latestMomPercent": 1.7492856309143492,
-      "latestYoyPercent": 55.96287417055299,
-      "latestYtdRevenueNt": 21039215000,
-      "latestYtdYoyPercent": 17.639650156596854,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2454615000,
+      "latestMomPercent": 4.287726319680332,
+      "latestYoyPercent": 58.5609195521098,
+      "latestYtdRevenueNt": 23493830000,
+      "latestYtdYoyPercent": 20.89957260811865,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4163,13 +4163,13 @@
       "classifications": [
         "IP & Design Services"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 197976000,
-      "latestMomPercent": 2.6085424192637205,
-      "latestYoyPercent": 31.65311184556149,
-      "latestYtdRevenueNt": 1517838000,
-      "latestYtdYoyPercent": 29.987719217112936,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 175646000,
+      "latestMomPercent": -11.279144946862246,
+      "latestYoyPercent": 60.4688556341245,
+      "latestYtdRevenueNt": 1693484000,
+      "latestYtdYoyPercent": 32.60013029152729,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4196,13 +4196,13 @@
       "classifications": [
         "Power & Thermal Components"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 45903000,
-      "latestMomPercent": -22.488644230931595,
-      "latestYoyPercent": -35.59823783601773,
-      "latestYtdRevenueNt": 804056000,
-      "latestYtdYoyPercent": -10.612771255780862,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 68846000,
+      "latestMomPercent": 49.98148269176306,
+      "latestYoyPercent": -19.839320020958258,
+      "latestYtdRevenueNt": 872902000,
+      "latestYtdYoyPercent": -11.416930094732622,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4212,13 +4212,13 @@
       "classifications": [
         "Discrete & Power Semiconductors"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 61030000,
-      "latestMomPercent": -17.856710230561127,
-      "latestYoyPercent": 14.079030991812777,
-      "latestYtdRevenueNt": 655427000,
-      "latestYtdYoyPercent": -5.8344599496865825,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 68244000,
+      "latestMomPercent": 11.820416188759626,
+      "latestYoyPercent": -6.56242726289415,
+      "latestYtdRevenueNt": 723671000,
+      "latestYtdYoyPercent": -5.903593152284436,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4244,13 +4244,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 81398000,
-      "latestMomPercent": -18.41517074099688,
-      "latestYoyPercent": -16.701971980883965,
-      "latestYtdRevenueNt": 971635000,
-      "latestYtdYoyPercent": 7.732488003051349,
-      "latestPublicationTimestamp": "2026-11-09T09:38:08.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 104777000,
+      "latestMomPercent": 28.721835917344407,
+      "latestYoyPercent": -11.739980120289099,
+      "latestYtdRevenueNt": 1076412000,
+      "latestYtdYoyPercent": 5.467514525626831,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4292,13 +4292,13 @@
       "classifications": [
         "Sensor & Imaging IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 93924000,
-      "latestMomPercent": 0.6968715826489698,
-      "latestYoyPercent": 17.191126194694682,
-      "latestYtdRevenueNt": 881370000,
-      "latestYtdYoyPercent": -4.591539598998036,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 97263000,
+      "latestMomPercent": 3.5550019164430817,
+      "latestYoyPercent": -10.511740026497865,
+      "latestYtdRevenueNt": 978633000,
+      "latestYtdYoyPercent": -5.214756013226483,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4324,13 +4324,13 @@
       "classifications": [
         "Test & Inspection Equipment"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 94493000,
-      "latestMomPercent": 7.54706243882452,
-      "latestYoyPercent": 153.31885689775348,
-      "latestYtdRevenueNt": 663706000,
-      "latestYtdYoyPercent": -18.62538590369511,
-      "latestPublicationTimestamp": "2026-11-06T17:24:14.987Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 104459000,
+      "latestMomPercent": 10.54681299143852,
+      "latestYoyPercent": 156.76326721234915,
+      "latestYtdRevenueNt": 768165000,
+      "latestYtdYoyPercent": -10.292642423633746,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4372,13 +4372,13 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 384854000,
-      "latestMomPercent": -2.533815868449244,
-      "latestYoyPercent": -12.941761958083088,
-      "latestYtdRevenueNt": 3967774000,
-      "latestYtdYoyPercent": -6.949473828869679,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 401980000,
+      "latestMomPercent": 4.449999220483612,
+      "latestYoyPercent": -3.946283707093275,
+      "latestYtdRevenueNt": 4369754000,
+      "latestYtdYoyPercent": -6.6810717630924,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4388,13 +4388,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 40639000,
-      "latestMomPercent": 30.07393656178984,
-      "latestYoyPercent": 37.890200868621065,
-      "latestYtdRevenueNt": 315185000,
-      "latestYtdYoyPercent": -32.42550801198904,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 43308000,
+      "latestMomPercent": 6.567582863751569,
+      "latestYoyPercent": 29.408952369569114,
+      "latestYtdRevenueNt": 358493000,
+      "latestYtdYoyPercent": -28.286053215388094,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4404,13 +4404,13 @@
       "classifications": [
         "EMS & ODM"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 792880000,
-      "latestMomPercent": 15.19512765639052,
-      "latestYoyPercent": 51.61475991333896,
-      "latestYtdRevenueNt": 5428985000,
-      "latestYtdYoyPercent": 16.438357633392958,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 832625000,
+      "latestMomPercent": 5.012738371506407,
+      "latestYoyPercent": 97.00665818028668,
+      "latestYtdRevenueNt": 6261610000,
+      "latestYtdYoyPercent": 23.13452941076989,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4437,13 +4437,13 @@
         "Foundry",
         "Memory"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 8027766000,
-      "latestMomPercent": 4.731884821835799,
-      "latestYoyPercent": 94.18661664949624,
-      "latestYtdRevenueNt": 60233204000,
-      "latestYtdYoyPercent": 56.98436948365341,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 8311153000,
+      "latestMomPercent": 3.5300854559039214,
+      "latestYoyPercent": 103.1067105603037,
+      "latestYtdRevenueNt": 68544358000,
+      "latestYtdYoyPercent": 61.42923950489922,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4486,13 +4486,13 @@
         "OSAT",
         "Sensor & Imaging IC Design"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 908258000,
-      "latestMomPercent": 3.515212299766929,
-      "latestYoyPercent": 22.828360964118072,
-      "latestYtdRevenueNt": 8409580000,
-      "latestYtdYoyPercent": 13.814972004314088,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 862617000,
+      "latestMomPercent": -5.025114009455463,
+      "latestYoyPercent": 10.003124302611024,
+      "latestYtdRevenueNt": 9272197000,
+      "latestYtdYoyPercent": 13.449236216063836,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4567,13 +4567,13 @@
         "PCB & Flex Circuits",
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 124119000,
-      "latestMomPercent": -23.69936866435935,
-      "latestYoyPercent": -32.694362049986175,
-      "latestYtdRevenueNt": 1842395000,
-      "latestYtdYoyPercent": -9.791144192568815,
-      "latestPublicationTimestamp": "2026-11-09T09:38:08.833Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 154855000,
+      "latestMomPercent": 24.763331963680017,
+      "latestYoyPercent": -1.6350227721703117,
+      "latestYtdRevenueNt": 1997250000,
+      "latestYtdYoyPercent": -9.207407602711891,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4599,13 +4599,13 @@
       "classifications": [
         "Test & Inspection Equipment"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 56410000,
-      "latestMomPercent": -40.41281108716779,
-      "latestYoyPercent": 5.524066071796023,
-      "latestYtdRevenueNt": 445422000,
-      "latestYtdYoyPercent": 14.315411800032336,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 90434000,
+      "latestMomPercent": 60.3155468888495,
+      "latestYoyPercent": 63.1793576326236,
+      "latestYtdRevenueNt": 535856000,
+      "latestYtdYoyPercent": 20.400033253719137,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4679,13 +4679,13 @@
       "classifications": [
         "Wafer & Process Materials"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 186611000,
-      "latestMomPercent": 0.19274960805790006,
-      "latestYoyPercent": 51.02253874479019,
-      "latestYtdRevenueNt": 1871706000,
-      "latestYtdYoyPercent": 14.534313065571403,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 197937000,
+      "latestMomPercent": 6.069309954932989,
+      "latestYoyPercent": 24.290127720496816,
+      "latestYtdRevenueNt": 2069643000,
+      "latestYtdYoyPercent": 15.400609554142259,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4888,13 +4888,13 @@
       "classifications": [
         "Interconnect"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 356851000,
-      "latestMomPercent": -11.543552625055773,
-      "latestYoyPercent": 34.82661689474599,
-      "latestYtdRevenueNt": 3566385000,
-      "latestYtdYoyPercent": 30.72410624383975,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 366576000,
+      "latestMomPercent": 2.7252270555497953,
+      "latestYoyPercent": 24.224730676299853,
+      "latestYtdRevenueNt": 3932961000,
+      "latestYtdYoyPercent": 30.08972409988132,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4936,13 +4936,13 @@
       "classifications": [
         "OSAT"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 861732000,
-      "latestMomPercent": 10.890034165267242,
-      "latestYoyPercent": 33.065883464742015,
-      "latestYtdRevenueNt": 7038134000,
-      "latestYtdYoyPercent": 17.82946125773105,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 844928000,
+      "latestMomPercent": -1.950026226251317,
+      "latestYoyPercent": 34.46495099170384,
+      "latestYtdRevenueNt": 7883062000,
+      "latestYtdYoyPercent": 19.412904551015252,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -4984,13 +4984,13 @@
       "classifications": [
         "OSAT"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2850560000,
-      "latestMomPercent": 2.09581224364659,
-      "latestYoyPercent": 30.914147753288628,
-      "latestYtdRevenueNt": 25570047000,
-      "latestYtdYoyPercent": 30.531009072271317,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2752008000,
+      "latestMomPercent": -3.457285585990121,
+      "latestYoyPercent": 28.579337939811776,
+      "latestYtdRevenueNt": 28322055000,
+      "latestYtdYoyPercent": 30.338773385759588,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -5000,13 +5000,13 @@
       "classifications": [
         "PCB & Flex Circuits"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 2327615000,
-      "latestMomPercent": 6.0856181443704935,
-      "latestYoyPercent": 55.173195396567095,
-      "latestYtdRevenueNt": 18960352000,
-      "latestYtdYoyPercent": 24.18795944107024,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 2290293000,
+      "latestMomPercent": -1.603443868509182,
+      "latestYoyPercent": 47.52375376089137,
+      "latestYtdRevenueNt": 21250645000,
+      "latestYtdYoyPercent": 26.341865956240667,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
@@ -5032,13 +5032,13 @@
       "classifications": [
         "Sensors & Optical Modules"
       ],
-      "latestMonth": "2026-10",
-      "latestRevenueNt": 428212000,
-      "latestMomPercent": 13.56902267603766,
-      "latestYoyPercent": 45.19450839710704,
-      "latestYtdRevenueNt": 3408389000,
-      "latestYtdYoyPercent": 11.560330950727252,
-      "latestPublicationTimestamp": "2026-11-10T19:38:03.696Z",
+      "latestMonth": "2026-11",
+      "latestRevenueNt": 332263000,
+      "latestMomPercent": -22.40689191335133,
+      "latestYoyPercent": 23.213702978521418,
+      "latestYtdRevenueNt": 3740652000,
+      "latestYtdYoyPercent": 12.505481430507492,
+      "latestPublicationTimestamp": "2026-12-10T22:25:20.798Z",
       "restatementFlag": false
     },
     {
